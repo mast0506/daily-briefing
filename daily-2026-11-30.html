@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日深度简报 · 2026年11月30日</title>
+<style>
+  :root{
+    --bg:#0d1117;--card:#161b22;--card2:#1c2330;--border:#2d333b;
+    --text:#e6edf3;--muted:#8b949e;--accent:#58a6ff;
+    --up:#3fb950;--down:#f85149;--gold:#d29922;--purple:#bc8cff;--cyan:#39c5cf;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.72;padding:20px}
+  .wrap{max-width:1040px;margin:0 auto}
+  header{text-align:center;padding:38px 22px;border:1px solid var(--border);border-radius:18px;background:linear-gradient(135deg,#161b22 0%,#182236 55%,#121826 100%);margin-bottom:24px}
+  header h1{font-size:30px;letter-spacing:2px}
+  header .date{color:var(--muted);margin-top:10px;font-size:14px}
+  header .tags{margin-top:15px}
+  header .tag{display:inline-block;padding:4px 12px;margin:3px;border-radius:20px;font-size:12px;border:1px solid var(--border);color:var(--muted);background:rgba(255,255,255,.02)}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px;margin-bottom:24px;box-shadow:0 10px 30px rgba(0,0,0,.16)}
+  .card h2{font-size:21px;margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid var(--border)}
+  .card h3{font-size:16px;margin:22px 0 10px;color:var(--accent)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:14px 0}
+  .metric{background:var(--card2);border:1px solid var(--border);border-radius:12px;padding:14px;text-align:center;min-height:104px}
+  .metric .label{font-size:12px;color:var(--muted)}
+  .metric .value{font-size:21px;font-weight:800;margin:5px 0}
+  .metric .chg{font-size:13px}
+  .up{color:var(--up)}.down{color:var(--down)}.flat{color:var(--muted)}.gold{color:var(--gold)}.purple{color:var(--purple)}.cyan{color:var(--cyan)}
+  table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0}
+  th,td{padding:10px;text-align:left;border-bottom:1px solid var(--border);vertical-align:top}
+  th{color:var(--muted);font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.4px}
+  tr:hover td{background:rgba(88,166,255,.04)}
+  ul{padding-left:21px}
+  li{margin:9px 0}
+  .hl{background:var(--card2);border-left:3px solid var(--accent);padding:15px 17px;border-radius:0 12px 12px 0;margin:15px 0;font-size:14px}
+  .hl.gold{border-left-color:var(--gold)}.hl.red{border-left-color:var(--down)}.hl.green{border-left-color:var(--up)}.hl.purple{border-left-color:var(--purple)}.hl.cyan{border-left-color:var(--cyan)}
+  .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+  .mini{background:var(--card2);border:1px solid var(--border);border-radius:12px;padding:16px}
+  .mini h4{font-size:14px;margin-bottom:8px;color:var(--text)}
+  .src{color:var(--muted);font-size:12px;margin-top:12px}
+  .note{font-size:12px;color:var(--muted);margin-top:10px}
+  footer{text-align:center;color:var(--muted);font-size:12px;padding:26px 10px 10px}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .divider{height:1px;background:var(--border);margin:22px 0}
+  @media(max-width:640px){body{padding:12px}.card{padding:20px}header h1{font-size:24px}.metric .value{font-size:18px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>📊 每日深度简报</h1>
+  <div class="date">2026年11月30日 星期一 · 新加坡时间 07:00 · 数据截至 11月27日美股收盘 / 11月29日OPEC+与中东局势 / 11月30日早盘前</div>
+  <div class="tags">
+    <span class="tag">🚢 航运</span><span class="tag">📈 财经</span>
+    <span class="tag">📰 时政</span><span class="tag">🤖 AI/机器人</span>
+    <span class="tag">🔗 GitHub Pages</span>
+  </div>
+</header>
+
+<!-- ============ 摘要 ============ -->
+<div class="card">
+  <h2>🧭 今日总览</h2>
+  <div class="cols">
+    <div class="mini">
+      <h4>市场主线</h4>
+      <ul>
+        <li>美股在感恩节后的缩短交易日强势修复：S&amp;P 500 涨 <b>1.60%</b> 至 <b>7,297.49</b>，Nasdaq 涨 <b>2.31%</b>；但11月整体仍可能是2008年以来最差11月，除非周一出现罕见大涨。</li>
+        <li>债券没有配合股票狂欢：10年期美债收益率升至 <b>4.94%</b>，期货市场已完全定价12月FOMC加息25bp至 <b>4.00%—4.25%</b>。</li>
+        <li>OPEC+ 周日维持2027年一季度产量目标不变，但把2027年产能基准/配额关键决定推迟到 <b>2027年6月6日或更早</b>；油市进入“地缘溢价 vs 过剩预期”的拉扯。</li>
+      </ul>
+    </div>
+    <div class="mini">
+      <h4>风险雷达</h4>
+      <ul>
+        <li>中东风险外溢：胡塞武装威胁打击沙特红海港口包括吉达；伊朗称一艘油轮在霍尔木兹海峡以东触雷起火，区域航运保险与绕航成本继续抬升。</li>
+        <li>美国拟对14个经济体加征“产能过剩”关税：中国拟 <b>20%</b>、部分商品合计或达 <b>45%</b>；欧盟、日本、韩国、台湾受15%上限约束，印度约17%，越南20%。</li>
+        <li>AI交易从估值扩张切换到现金流验证：半导体反弹由HBM/网络/定制ASIC扩散，但高杠杆AI云、出口管制与机器人商业化可靠性成为新筛选器。</li>
+      </ul>
+    </div>
+  </div>
+  <div class="hl gold"><b>一句话判断：</b>周一开盘面对的是“股票修复、债券偏鹰、油价待OPEC+消化、航运风险溢价上行”的组合；12月方向由四个锚决定——美国就业与FOMC、OPEC+执行与中东航运安全、关税公众评论期博弈、AI资本开支能否转成收入。</div>
+</div>
+
+<!-- ============ 时政 ============ -->
+<div class="card">
+  <h2>📰 时政要闻</h2>
+
+  <h3>🔥 头条：OPEC+“只决定不决定”，2027配额悬念推到6月</h3>
+  <ul>
+    <li>路透社11月29日报道，OPEC+ 周日会议维持现有产量目标，并同意将2027年一季度目标保持不变；但市场更关注的2027年产能基准与全年配额未落定，声明未列出明年适用配额，部长们把产能水平决定推迟到 <b>2027年6月6日</b> 或市场条件允许时提前。</li>
+    <li>分歧核心仍是“产能评估”：伊拉克、哈萨克斯坦质疑评估值过低；阿联酋已在5月退出OPEC/OPEC+以提高产量，安哥拉2024年退出，伊拉克也曾警告若配额不提高可能退出。美国继续抢占市场份额，令联盟内部约束更难。</li>
+    <li>油价背景：Brent 周五结算 <b>$95.44</b>，WTI 周五约 <b>$83.08</b>。Rystad 预计即便海湾供应只部分恢复，2027年全球原油过剩仍可达 <b>500万桶/日</b>，约全球需求5%；但伊朗战争、霍尔木兹水雷与红海港口威胁又使短期风险溢价难以快速消退。</li>
+  </ul>
+  <div class="hl red"><b>影响研判：</b>OPEC+没有给市场“确定性”，只是把不确定性延期。对油价而言，短期仍由中东袭击/航运中断定价；中期则进入“高油价刺激非OPEC供应 + 2027过剩”的压力测试。油运、保险、炼化利润与通胀预期都会被这条线反复拉扯。</div>
+
+  <h3>🌏 区域动态</h3>
+  <div class="cols">
+    <div class="mini">
+      <h4>美国/贸易</h4>
+      <ul>
+        <li>USTR 拟对14个经济体加征新关税，理由为“产能过剩/生产与需求脱节”：中国20%，部分中国商品叠加既有税率后或达45%；欧盟、日本、韩国、台湾适用15%上限；印度17%；柬埔寨、印尼18%；越南20%；新加坡此前报道为10%。</li>
+        <li>新关税仍需公众评论，最早2027年1月生效；美方称不会与汽车、钢铝等部门关税叠加，强制劳动与产能过剩两类税率取高者。欧盟拒绝其前提，中方警告不要打关税战、贸易战。</li>
+        <li>政治背景：中期选举后共和党失去参众两院，关税既有产业保护逻辑，也有弥补最高法院推翻全球关税后收入缺口的财政逻辑；12月G20迈阿密峰会前，中美仍有谈判窗口。</li>
+      </ul>
+    </div>
+    <div class="mini">
+      <h4>俄乌/黑海—地中海</h4>
+      <ul>
+        <li>过去24小时俄罗斯对乌克兰多地的无人机/导弹袭击造成至少10人死亡、55人受伤；切尔尼戈夫州 Nizhyn 一处企业建筑被击中致7人死亡。俄方称一夜击落 <b>1,246架</b> 乌克兰无人机，接近战争以来最高。</li>
+        <li>基辅警告居民可能出现水电中断；独立报称乌方本周在利比亚打击一艘停靠的俄罗斯军舰并造成两名利比亚海军军官死亡，冲突外溢至地中海的线索继续增强。</li>
+        <li>ISW/CTP评估：俄海军正把乌克兰战争经验制度化——Kalibr巡航导弹因乌方拦截率高而被更多留作库存或转交黑海以外舰队；新潜艇携带Zirkon准弹道导弹，意在利用西方反导拦截弹产能缺口。</li>
+      </ul>
+    </div>
+    <div class="mini">
+      <h4>中东/红海—霍尔木兹</h4>
+      <ul>
+        <li>沙特领导的联盟称拦截射向利雅得的弹道导弹并打击萨达发射平台；胡塞武装随后威胁把所有沙特红海港口列为目标，包括吉达，并要求船公司撤船。</li>
+        <li>伊朗海军称一艘油轮在霍尔木兹海峡以东触雷起火，并击落一架侦察无人机；此前伊朗已报告两起油轮/水雷事件。AP称巴基斯坦将派兵赴沙特协防导弹与无人机威胁。</li>
+        <li>Etihad 阿布扎比—利雅得/达曼客货运航班取消延长至12月31日；区域航空、港口、战争险、船员派遣与原油/成品油物流成本继续上升。</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>🧠 地缘—市场传导</h3>
+  <ul>
+    <li><b>能源：</b>OPEC+推迟决定使“供应纪律”不可验证；若霍尔木兹通行继续受限，油轮运力周转下降会放大油价波动，但若冲突未封锁出口，2027过剩预期会压制远端价格。</li>
+    <li><b>航运：</b>红海风险从“绕航好望角”升级为“沙特红海港口本身可能成为目标”，这会同时影响集装箱、汽车船、油轮、LNG与海军护航成本；黑海—地中海的无人机/无人艇战法正在改变军用与商用航运风险评估。</li>
+    <li><b>贸易：</b>关税公众评论期给企业与游说集团留下博弈空间；短期最敏感的是跨太平洋货量、亚洲出口链、人民币汇率与美国进口通胀。</li>
+  </ul>
+</div>
+
+<!-- ============ 航运 ============ -->
+<div class="card">
+  <h2>🚢 航运市场</h2>
+
+  <h3>📊 核心指数</h3>
+  <div class="grid">
+    <div class="metric"><div class="label">BDI 波罗的海干散货</div><div class="value">3,137</div><div class="chg down">周五小幅回落 · 周涨约4.6%</div></div>
+    <div class="metric"><div class="label">BCI 好望角型</div><div class="value">5,023</div><div class="chg down">高位回吐 · 前日TCE约$42,747/天</div></div>
+    <div class="metric"><div class="label">BPI 巴拿马型</div><div class="value">2,315</div><div class="chg up">+1.85% · TCE约$20,456/天</div></div>
+    <div class="metric"><div class="label">BSI 超灵便型</div><div class="value">1,818</div><div class="chg up">小幅上行 · 区域船型偏强</div></div>
+    <div class="metric"><div class="label">Drewry WCI</div><div class="value">$4,032</div><div class="chg down">-3% · 五周连降但同比仍翻倍</div></div>
+    <div class="metric"><div class="label">SCFI 综合</div><div class="value">3,503.78</div><div class="chg down">-1.92% · 三连降</div></div>
+  </div>
+
+  <h3>💰 船型租金与运价</h3>
+  <table>
+    <tr><th>板块</th><th>最新读数</th><th>变化/结构</th><th>解读</th></tr>
+    <tr><td>好望角型 Capesize</td><td>BCI 5,023；C5西澳—中国约 $13.8/吨、C3巴西—中国约 $35/吨区间</td><td class="down">周四冲至近两个月高位后周五回吐</td><td>铁矿价格与中国12月补库预期支撑，但高位成交转谨慎；Simandou/几内亚增量与澳巴发运节奏仍是12月关键。</td></tr>
+    <tr><td>巴拿马型 Panamax</td><td>BPI 2,315；P3A太平洋往返约 $20,565/天，美湾—中国/日本约 $30,447/天</td><td class="up">继续走强</td><td>煤炭、谷物与美湾粮食出口支撑；大西洋—远东航线11月中旬周涨12.5%，显示粮食季与运力再平衡。</td></tr>
+    <tr><td>超灵便/灵便型</td><td>BSI 1,818；BHSI约1,054</td><td class="up">小船相对韧性</td><td>Signal Ocean/Hellenic 提示亚洲Supramax/Handysize可用运力偏紧，现货尚未完全反映；大西洋期租仍有约$28,000/天四个月成交。</td></tr>
+    <tr><td>集装箱 跨太平洋</td><td>上海—洛杉矶 $6,437/40ft；上海—纽约 $7,615/40ft</td><td class="down">-8% / -7%，八周连跌</td><td>感恩节前后需求弱、运力投放高；船公司增加空班，但Drewry仍预计下周继续下滑。</td></tr>
+    <tr><td>集装箱 亚洲—欧洲/地中海</td><td>上海—鹿特丹 $3,485/40ft；上海—热那亚 $4,802/40ft</td><td class="up">地中海+8%，北欧持平</td><td>12月PSS $1,000—1,500/40ft、春节前备货、新合同季与欧洲拥堵共同支撑；若涨价函执行率不足，1月仍会回落。</td></tr>
+  </table>
+
+  <h3>🏗️ 新造船 / 二手船 / 订单</h3>
+  <ul>
+    <li><b>新造船价继续温和上行：</b>Bancosta 10月评估：Capesize <b>$75.0m</b>（环比+0.6%、同比+6.5%），Kamsarmax <b>$37.5m</b>，Ultramax <b>$35.7m</b>，Handysize <b>$31.1m</b>；油轮侧VLCC <b>$125.6m</b>，Suezmax <b>$84.7m</b>，LR2涂层 <b>$73.2m</b>，MR2涂层 <b>$46.3m</b>。</li>
+    <li><b>二手船显著强于新船：</b>Baltic 11月20日评估：Capesize <b>$76.2m</b>（同比+21.6%），Kamsarmax <b>$42.1m</b>（+29.2%），Handysize <b>$31.3m</b>（+21.9%）；油轮更夸张，VLCC <b>$215.9m</b>（+83.8%），Suezmax <b>$140.5m</b>（+78.3%），Aframax <b>$101.0m</b>（+55.8%），MR成品油轮 <b>$53.3m</b>（+27.1%）。</li>
+    <li><b>S&amp;P成交：</b>Week 47报告出现两艘VLCC以每艘 <b>$210m</b> 售予Volare；Capesize EVER ABILITY 报 <b>$39.7m</b>；拆解价约 <b>$570/ldt</b>。此前 Seaking（VLCC）报 $177m、Tataki（Suezmax）报 $96.0—96.5m，说明即期运力溢价仍极高。</li>
+    <li><b>订单簿口径分歧但方向一致：</b>Banchero Costa 统计五大类商船订单簿10月底 <b>172.3m CGT</b>、5,488艘、同比+24%；Xclusiv 更宽口径称全球订单簿达 <b>226.1m CGT</b>，超过2008年9月峰值。油轮订单/船队比约26.1%，VLCC/ULCC订单相当于现有运力32.8%，2028—2029交付峰值是中期最大供给风险。</li>
+  </ul>
+
+  <h3>🌊 行业新闻</h3>
+  <ul>
+    <li><b>红海/霍尔木兹：</b>胡塞把威胁范围扩大到沙特红海港口，意味着此前“曼德海峡—红海绕航”逻辑可能升级为“港口—航线—保险”全链条重新定价；霍尔木兹水雷与无人机事件继续压低有效油轮周转。</li>
+    <li><b>干散货：</b>BDI虽周五回落，但11月中旬以来从2,740附近升至3,100上方，核心驱动是Capesize铁矿/煤炭与大西洋粮食；当前更像高波动上行，而不是无回调单边牛。</li>
+    <li><b>集运：</b>WCI五周连降与SCFI三连降显示跨太平洋仍在出清；亚洲—欧洲12月涨价能否站住，取决于空班执行、港口拥堵与春节前补货强度。若美国关税引发抢运，跨太平洋跌势可能被阶段性打断。</li>
+    <li><b>油运：</b>地缘风险支撑即期TCE与二手船价，但VLCC交付正在放量：2026年迄今交付35艘，约为2025全年7艘的5倍；当前订单簿349艘，2028/2029计划交付125/113艘，中国船厂占全球VLCC订单约77%。</li>
+  </ul>
+
+  <div class="hl"><b>分析与机会：</b>航运内部要分层看：干散货短线趋势仍偏多，但BDI接近3,150后波动会加大，Capesize适合看成交与铁矿补库而非追指数；亚洲Supramax/Handysize的区域错配更值得跟踪。集运只做航线分化，不做指数信仰：跨太平洋偏弱未止，欧地线有PSS与春节前备货支撑。油运即期强、资产更热，但二手VLCC价格已显著高于新造，说明市场在为“现在就有船”付溢价；2027—2028交付峰值与制裁正常化是反向风险。</div>
+</div>
+
+<!-- ============ 财经 ============ -->
+<div class="card">
+  <h2>📈 全球财经</h2>
+
+  <h3>🇺🇸 美股：修复很强，月度伤口仍深</h3>
+  <div class="grid">
+    <div class="metric"><div class="label">S&amp;P 500</div><div class="value">7,297.49</div><div class="chg up">+1.60% · 周涨5.6%</div></div>
+    <div class="metric"><div class="label">Dow Jones</div><div class="value">50,774.94</div><div class="chg up">+1.18% · 周涨5.5%</div></div>
+    <div class="metric"><div class="label">Nasdaq</div><div class="value">24,129.50</div><div class="chg up">+2.31% · 周涨6.7%</div></div>
+    <div class="metric"><div class="label">Russell 2000</div><div class="value">2,750.30</div><div class="chg up">+1.71% · 周涨6.5%</div></div>
+    <div class="metric"><div class="label">VIX</div><div class="value">23.81</div><div class="chg up">-15.84% · 仍非低风险区</div></div>
+    <div class="metric"><div class="label">10Y UST</div><div class="value">4.94%</div><div class="chg down">+9bp · 12月加息已完全定价</div></div>
+  </div>
+  <ul>
+    <li>周五半日交易反弹广度改善，科技/AI领涨；但S&amp;P 500仍较10月30日收盘 <b>7,580.07</b> 低约 <b>3.73%</b>，若周一不能大涨，11月将是2008年以来最差11月，也是继10月-0.93%后的连续第二个月下跌。</li>
+    <li>债市更诚实：2年期收益率4.69%、10年期4.94%、30年期5.33%；10月核心PCE升至 <b>3.3%</b> 高于预期， headline PCE <b>3.8%</b>，Fed blackout 已启动至12月10日，下一份关键数据是12月4日非农。</li>
+    <li>风格上，AI修复不等于AI安全：此前11月20日半导体暴跌显示高估值+融资链+出口管制仍能让纳指单周跌10%；周五反弹更像仓位回补与空头挤压，而非新趋势确认。</li>
+  </ul>
+
+  <h3>🌍 欧亚市场</h3>
+  <table>
+    <tr><th>市场</th><th>收盘</th><th>涨跌</th><th>备注</th></tr>
+    <tr><td>STOXX Europe 600</td><td>643.85</td><td class="up">+1.08% · 周涨2.91%</td><td>科技、矿业、银行领涨；但欧洲预算与乌克兰贷款分歧仍在。</td></tr>
+    <tr><td>Germany DAX</td><td>25,441.24</td><td class="up">+0.90%</td><td>工业与半导体设备修复。</td></tr>
+    <tr><td>UK FTSE 100</td><td>10,698.81</td><td class="up">+0.84%</td><td>矿业权重受益铜金反弹。</td></tr>
+    <tr><td>France CAC 40</td><td>8,156.09</td><td class="up">+0.58%</td><td>三季度GDP环比-0.2%压制弹性。</td></tr>
+    <tr><td>Japan Nikkei 225</td><td>58,711.11</td><td class="up">+2.11%</td><td>芯片/AI买气回归，日元159附近。</td></tr>
+    <tr><td>Hong Kong Hang Seng</td><td>22,694.77</td><td class="up">+2.11%</td><td>科技与中国政策预期支撑。</td></tr>
+    <tr><td>Shanghai Composite</td><td>3,606.49</td><td class="up">+3.73%</td><td>资本市场支持预期点燃风险偏好。</td></tr>
+    <tr><td>Shenzhen Composite</td><td>2,029.86</td><td class="up">+7.18%</td><td>高beta成长/机器人/半导体弹性更大。</td></tr>
+    <tr><td>Korea Kospi</td><td>4,915.68</td><td class="up">+4.34%</td><td>外资净买，半导体领涨；Kosdaq涨幅更大。</td></tr>
+    <tr><td>India Sensex</td><td>83,339.26</td><td class="down">-1.17%</td><td>IT/汽车/金融拖累，油价与关税预期压制。</td></tr>
+  </table>
+
+  <h3>🛢️ 大宗商品与加密</h3>
+  <div class="grid">
+    <div class="metric"><div class="label">Brent 原油</div><div class="value">$95.44</div><div class="chg gold">周五结算 · OPEC+后待消化</div></div>
+    <div class="metric"><div class="label">WTI 原油</div><div class="value">$83.08</div><div class="chg down">-$0.60 · 关注周一开盘</div></div>
+    <div class="metric"><div class="label">COMEX 黄金</div><div class="value">$3,652</div><div class="chg up">+2.4% · 避险+实际利率博弈</div></div>
+    <div class="metric"><div class="label">白银</div><div class="value">$43.71</div><div class="chg up">+5.2% · 高beta贵金属</div></div>
+    <div class="metric"><div class="label">铜</div><div class="value">$12,201/t</div><div class="chg up">+3.0% · 回到1.2万美元上方</div></div>
+    <div class="metric"><div class="label">BTC</div><div class="value">约 $59.5k</div><div class="chg down">低于12/4 max pain $62k</div></div>
+    <div class="metric"><div class="label">ETH</div><div class="value">$1.64k—1.74k</div><div class="chg down">仍弱于BTC · puts偏贵</div></div>
+  </div>
+  <ul>
+    <li><b>原油：</b>OPEC+维持一季度目标但推迟2027基准，短线降低“立即增产”风险，却提高政策不可预测性；若霍尔木兹/红海继续出事，Brent 仍可能快速重返100美元上方，若出口恢复，2027过剩预期会压制远月。</li>
+    <li><b>贵金属/工业金属：</b>黄金与白银周五大幅反弹，背景是股市修复、地缘风险与美元/收益率拉扯；铜受全球股市与中国政策预期提振，但关税若推高美国通胀，会反向压制制造业需求预期。</li>
+    <li><b>加密：</b>BTC 11月曾低至约 $57.5k—57.9k，ETF月流出规模报道在 $4.7b—5.39b；Deribit 12月4日BTC期权未平仓约 $1.77b、max pain $62k，12月25日约 $10.0b、max pain $70k。ETH 30日DVOL约65.4，25Δ put-call IV +6.7，防御情绪仍浓。</li>
+  </ul>
+
+  <h3>🏦 宏观与本周日历</h3>
+  <ul>
+    <li><b>美国：</b>Fed blackout 进行中；12月8—9日FOMC加息25bp已被完全定价，关键变量是12月4日非农就业/薪资是否足以支持“连续加息”叙述。</li>
+    <li><b>关税：</b>USTR公众评论期将决定企业豁免清单与执行细节；12月G20迈阿密峰会前，中美、美欧、美越/东南亚谈判都可能释放阶段性 headlines。</li>
+    <li><b>欧洲/中国：</b>欧洲关注长期预算与援乌资金；中国关注资本市场支持政策能否延续到12月中央经济工作会议预期，以及关税压力下的出口与汇率管理。</li>
+    <li><b>航运/能源：</b>OPEC+声明消化、JMMC后续、霍尔木兹/红海事件、12月集运PSS执行率、干散货中国补库节奏。</li>
+  </ul>
+
+  <div class="hl green"><b>跨资产结论：</b>短线风险偏好修复仍在，但它建立在“债券不继续抛售、油价不失控、关税不立即落地”的前提上。配置上，优先保留高质量科技与政策托底中国beta的反弹仓位，同时用能源、黄金/白银、短债与现金对冲OPEC+后油价波动；加密仍按高beta风险资产处理，BTC未收复$62k—64k前不谈趋势反转。</div>
+</div>
+
+<!-- ============ AI/机器人 ============ -->
+<div class="card">
+  <h2>🤖 AI / 机器人</h2>
+
+  <h3>🔥 今日热点</h3>
+  <ul>
+    <li><b>OpenAI机器人团队不是“解散”，而是并入主线：</b>11月13日确认独立机器人团队拆分，机器人研究并入首席研究官Mark Chen体系，应用机器人与硬件团队转入Greg Brockman领导的Applied组织；OpenAI称机器人仍是长期计划，包括人形方向。</li>
+    <li><b>通用大模型正在吃掉专用机器人模型：</b>Google 11月17日称更便宜的Gemini 4 Hydrogen在机器人任务上超过专用Gemini Robotics ER 2；Anthropic称Claude Fable 5.2在RoboDojo双臂仿真基准达64.9%，远高于其自测Astra的29.8%。</li>
+    <li><b>机器人底座开源化加速：</b>NVIDIA发布GR00T 2并开放背后栈，定位“机器人不再是精英运动”；研究界开始用前沿LLM写仿真环境、复盘失败episode、调度专用技能模型。</li>
+    <li><b>中国具身智能进入标准化与资本密集期：</b>工信部11月16日发布六项人形/具身智能行业标准；2026上半年中国具身智能融资约 <b>935亿元/322起</b>，大型融资中国资背景机构参与约42%。</li>
+  </ul>
+
+  <h3>🧪 硅谷前沿</h3>
+  <table>
+    <tr><th>公司/机构</th><th>动态</th><th>市场/产业含义</th></tr>
+    <tr><td>OpenAI</td><td>机器人团队重组；研究线归Mark Chen，应用/硬件归Greg Brockman；公司否认放弃机器人。</td><td>从“专门造机器人”转向“通用模型直接控制物理设备”；优势是模型规模，风险是硬件可靠性、数据闭环与安全责任。</td></tr>
+    <tr><td>Google DeepMind</td><td>Gemini 4 Hydrogen取代Gemini Robotics ER 2，并为Antigravity推出机器人插件。</td><td>专用具身模型若被通用模型追平，机器人软件栈会更快商品化；差异化转向数据、场景和硬件接口。</td></tr>
+    <tr><td>Anthropic</td><td>Claude Fable 5.2在RoboDojo双臂仿真大幅领先；IPO后股价周五涨约11%至$91.88。</td><td>安全/可控推理品牌开始外溢到机器人基准；但仿真高分不等于真实工厂可靠。</td></tr>
+    <tr><td>NVIDIA</td><td>GR00T 2与开源栈；同时出口管制与Blackwell流向中国数据中心报道令政策风险升温。</td><td>卖铲人逻辑仍强，但政策折价上升；机器人平台化能扩大GPU/边缘计算需求。</td></tr>
+    <tr><td>Meta / Amazon / Apple</td><td>Meta与Fourier合作Max人形原型；Amazon收购人形初创；Apple公开演示人形能力。</td><td>巨头把AI叙事从云端扩展到“AI需要身体”；但家庭通用机器人仍受成本、可靠性与安全约束。</td></tr>
+  </table>
+
+  <h3>🇨🇳 中国动态</h3>
+  <ul>
+    <li><b>标准落地：</b>工信部公告批准274项行业标准，其中六项直接面向人形/具身智能：训练场、训练数据管理、智能能力分级、一体化电关节、灵巧手，以及具身智能数据生成系统技术框架；另有“人形机器人信息安全”强制性国标项目仍在征求意见。</li>
+    <li><b>资本图谱：</b>Ant Group领投Simplexity Robotics <b>$100m</b> pre-Series A，腾讯参投，估值 <b>$1.6b</b>；Simplexity做轮式人形与通用机器人，强调VLA模型与工商业场景。Galaxea AI累计融资近30亿元，采集约10万小时真实机器数据；Spirit AI的“Moz”人形已进入CATL产线。</li>
+    <li><b>产业判断：</b>中国优势在制造节拍、供应链、场景密度与政策标准化；短板在高端芯片、部分精密零部件可靠性、原创基础模型与海外合规。11月10日稀土永磁相关截止日期也提醒：人形机器人30+电机离不开高性能磁材，供应链地缘化会成为成本变量。</li>
+    <li><b>商业化顺序：</b>先工业巡检/仓储搬运/门店接待/教育科研/数据采集，再半结构化商业服务，最后才是家庭通用。Counterpoint称2026上半年超过60%机器人出货仍用于娱乐、数据采集或研究，说明“能演示”与“能7×24运维”之间还有鸿沟。</li>
+  </ul>
+
+  <h3>💹 AI 相关股价快照（11/27报道口径）</h3>
+  <table>
+    <tr><th>标的</th><th>表现</th><th>备注</th></tr>
+    <tr><td>Anthropic (ANT)</td><td class="up">+11% 至 $91.88</td><td>IPO后价格发现；仍低于首日收盘，较$83发行价高约10.7%。</td></tr>
+    <tr><td>NVIDIA (NVDA)</td><td class="up">约 +0.8%</td><td>盘初强、盘中反复；仍较10月高点回撤逾37%，出口管制压制估值。</td></tr>
+    <tr><td>Micron / Marvell</td><td class="up">+7.6% / +7.3%</td><td>HBM/存储与定制芯片、网络反弹，Marvell财报超预期。</td></tr>
+    <tr><td>Broadcom / AMD</td><td class="up">显著反弹</td><td>ASIC/网络与GPU替代预期回温。</td></tr>
+    <tr><td>Meta / Amazon / Tesla</td><td class="up">约 +3% / +4% / +5%</td><td>Magnificent Seven多数参与修复。</td></tr>
+    <tr><td>Nebius / CoreWeave</td><td class="up">反弹但分化</td><td>AI云修复；CoreWeave债券收益率飙升提示融资链仍脆弱。</td></tr>
+  </table>
+
+  <div class="hl purple"><b>深度分析：</b>AI主线没有结束，但筛选标准升级：从“谁模型大”转向“谁有电力、算力、网络、数据闭环、合规与真实收入”。机器人是下一阶段最大叙事，却也会是最快暴露“演示泡沫”的领域。投资上优先看确定性卖铲人：HBM、先进封装、光互连/网络、电力设备、数据中心融资链、仿真与机器人数据基础设施；整机厂只看有真实场景、可复购运维合同和清晰单位经济模型者。警惕三类故事：只靠融资堆算力的AI云、只有benchmark没有故障率的机器人、把出口管制当短期噪音的硬件供应链。</div>
+</div>
+
+<!-- ============ 机会与风险 ============ -->
+<div class="card">
+  <h2>🎯 今日关注清单</h2>
+  <div class="cols">
+    <div class="mini">
+      <h4>可关注</h4>
+      <ul>
+        <li>油市：OPEC+“无决定”后的第一反应；若Brent开盘站稳$96—97，说明市场更信地缘溢价而非2027过剩。</li>
+        <li>干散货：BDI在3,050—3,100上方能否稳住；关注Capesize周五回吐后是否有铁矿/煤炭实盘接力。</li>
+        <li>集运：12月亚洲—欧洲PSS执行率；跨太平洋是否出现更大规模空班或关税抢运。</li>
+        <li>AI链：HBM、网络/光互连、先进封装、电力设备强于纯应用叙事；Anthropic能否站稳IPO价上方。</li>
+        <li>中国资产：政策托底下的A股/港股科技、券商、机器人产业链、稀土磁材与精密零部件。</li>
+      </ul>
+    </div>
+    <div class="mini">
+      <h4>需规避/对冲</h4>
+      <ul>
+        <li>关税敏感出口链、低毛利代工、依赖美国单一市场的消费电子与纺服。</li>
+        <li>高估值但现金流为负的AI云/机器人概念股，尤其债务融资驱动扩张者。</li>
+        <li>原油空头需防霍尔木兹/红海超预期；油运多头需防2027—2028交付峰值与制裁正常化。</li>
+        <li>加密高杠杆合约：BTC未收复$62k—64k前仍属熊市结构修复；ETH/BTC未确认反转。</li>
+        <li>长久期债券/TLT在12月FOMC前仍受4.94%—5.33%收益率曲线压制。</li>
+      </ul>
+    </div>
+  </div>
+  <div class="hl cyan"><b>本周催化剂：</b>OPEC+声明消化与油市开盘 → 美国11月非农（12/4） → 12月FOMC（12/8—9） → G20迈阿密中美互动 → 关税公众评论与企业豁免博弈 → 12月集运PSS执行 → AI公司财报/出口管制进展。</div>
+</div>
+
+<!-- ============ 来源 ============ -->
+<div class="card">
+  <h2>🔎 主要信息来源</h2>
+  <ul class="src">
+    <li>时政/宏观：Reuters（经USNews/Charlotte Observer/Merced Sun-Star转引）、AFP、DW、France 24、The Guardian、Al Jazeera、CNBC、Gulf News、Independent、ISW/CTP。</li>
+    <li>航运：Baltic Exchange/Trading Economics快讯、Drewry WCI（经InteriorDaily/ShipUniverse转引）、Shanghai Shipping Exchange SCFI（经Yihang/Instagram转引）、Hellenic Shipping News/Signal Ocean、Bancosta Weekly、Banchero Costa/Maritime Gazette、Xclusiv/Capital Link、Frelsea、TR Maritime。</li>
+    <li>市场：WSJ Market Data、Yahoo Finance、AP/Barchart、CNBC、Rio Times、CEO Economy、24/7 Wall St.、Morningstar/Dow Jones。</li>
+    <li>商品/加密：Midland Street News市场快报、MLQ.ai、CoinDesk Daybook、Fuelmaps、Blockworks Intel、Darley Technologies、BlockWorld。</li>
+    <li>AI/机器人：Shattered.io、Humanoids Daily、CellCog、Dealroom、New Market Pitch、Artificial Curiosity Labs、RobotMe、KrASIA、MEAN CEO startups、LinkedIn/John Koetsier。</li>
+  </ul>
+  <p class="note">说明：周一07:00新加坡时间截稿；美股/欧亚股指为11月27日收盘，OPEC+与中东为11月29日报道，BDI/集运为最新公开周度或交易日口径。不同数据商存在时区、单位与截稿差异，文中以区间或“报道口径”标注。本简报仅供资讯参考，不构成投资建议。</p>
+</div>
+
+<footer>
+  简报由 AI 自动生成 · 部署：GitHub Pages / mast0506/daily-briefing · <a href="https://mast0506.github.io/daily-briefing/">https://mast0506.github.io/daily-briefing/</a>
+</footer>
+
+</div>
+</body>
+</html>
