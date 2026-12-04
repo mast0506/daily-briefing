@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>每日资讯简报 | 2026年12月5日</title>
+  <style>
+    :root { --primary:#1a237e; --secondary:#283593; --accent:#ff6f00; --bg:#f5f5f5; --card:#fff; --text:#333; --light:#666; --border:#e0e0e0; --up:#4caf50; --down:#f44336; }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.7; }
+    .header { background:linear-gradient(135deg,var(--primary),var(--secondary)); color:#fff; padding:40px 20px; text-align:center; }
+    .header h1 { font-size:2em; margin-bottom:10px; }
+    .header .date { font-size:1.1em; opacity:.9; }
+    .header .meta { margin-top:10px; font-size:.85em; opacity:.75; }
+    .nav { background:var(--card); border-bottom:2px solid var(--border); position:sticky; top:0; z-index:100; display:flex; justify-content:center; flex-wrap:wrap; }
+    .nav button { padding:15px 30px; border:none; background:none; font-size:16px; cursor:pointer; color:var(--light); border-bottom:3px solid transparent; transition:all .3s; font-family:inherit; }
+    .nav button.active { color:var(--primary); border-bottom-color:var(--accent); font-weight:600; }
+    .container { max-width:1200px; margin:0 auto; padding:20px; }
+    .section { display:none; animation:fadeIn .3s; }
+    .section.active { display:block; }
+    @keyframes fadeIn { from{opacity:0;transform:translateY(10px)} to{opacity:1;transform:translateY(0)} }
+    .card { background:var(--card); border-radius:12px; padding:24px; margin-bottom:20px; box-shadow:0 2px 8px rgba(0,0,0,.08); }
+    .card h2 { color:var(--primary); font-size:1.4em; margin-bottom:16px; padding-bottom:12px; border-bottom:2px solid var(--accent); }
+    .card h3 { color:var(--secondary); font-size:1.1em; margin:18px 0 10px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:16px; margin:16px 0; }
+    .stat { background:#f8f9fa; border-radius:8px; padding:16px; border-left:4px solid var(--accent); }
+    .stat .label { font-size:.85em; color:var(--light); }
+    .stat .value { font-size:1.45em; font-weight:700; color:var(--primary); margin:4px 0; }
+    .stat .note { font-size:.82em; color:var(--light); }
+    .up { color:var(--up); } .down { color:var(--down); }
+    table { width:100%; border-collapse:collapse; margin:12px 0; font-size:.92em; }
+    th { background:var(--primary); color:#fff; padding:10px; text-align:left; }
+    td { padding:10px; border-bottom:1px solid var(--border); vertical-align:top; }
+    tr:hover { background:#f5f5f5; }
+    .news-item { padding:14px 0; border-bottom:1px solid var(--border); }
+    .news-item:last-child { border-bottom:none; }
+    .news-item .title { font-weight:600; color:var(--primary); margin-bottom:4px; }
+    .news-item .source { font-size:.8em; color:var(--light); margin-bottom:6px; }
+    .news-item .summary { font-size:.92em; color:var(--text); }
+    .tag { display:inline-block; padding:2px 10px; border-radius:12px; font-size:.75em; font-weight:600; margin-right:6px; }
+    .tag-red { background:#ffebee; color:#c62828; } .tag-green { background:#e8f5e9; color:#2e7d32; }
+    .tag-blue { background:#e3f2fd; color:#1565c0; } .tag-orange { background:#fff3e0; color:#ef6c00; }
+    .tag-gray { background:#eceff1; color:#455a64; }
+    .highlight-box { background:#fff8e1; border-left:4px solid #ffc107; padding:14px 18px; border-radius:0 8px 8px 0; margin:14px 0; }
+    .risk-box { background:#ffebee; border-left:4px solid #ef5350; padding:14px 18px; border-radius:0 8px 8px 0; margin:14px 0; }
+    .insight-box { background:#e8f5e9; border-left:4px solid #66bb6a; padding:14px 18px; border-radius:0 8px 8px 0; margin:14px 0; }
+    .footer { text-align:center; padding:30px 20px; color:var(--light); font-size:.85em; }
+    a { color:#1565c0; text-decoration:none; } a:hover { text-decoration:underline; }
+    @media (max-width:600px) { .header h1{font-size:1.4em} .grid{grid-template-columns:1fr} .nav button{padding:12px 16px;font-size:14px} .card{padding:18px} }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>📰 每日资讯简报</h1>
+    <div class="date">2026年12月5日 星期六</div>
+    <div class="meta">数据截至 12月4日（周五收盘）｜来源：Baltic Exchange、Drewry、Shanghai Shipping Exchange、Reuters、Bloomberg、Fortune、SCMP、SeaNews、Hellenic Shipping News、Humanoids Daily、Yahoo Finance 等</div>
+  </div>
+
+  <div class="nav">
+    <button class="active" onclick="showSection('shipping',this)">🚢 航运</button>
+    <button onclick="showSection('finance',this)">📈 财经</button>
+    <button onclick="showSection('politics',this)">📰 时政</button>
+    <button onclick="showSection('ai',this)">🤖 AI/机器人</button>
+  </div>
+
+  <div class="container">
+
+  <!-- ============ 航运 ============ -->
+  <div id="shipping" class="section active">
+    <div class="card">
+      <h2>🚢 航运市场深度</h2>
+
+      <h3>📊 核心指数（12/3 收盘，BDI 创两个月新高）</h3>
+      <div class="grid">
+        <div class="stat"><div class="label">Baltic Dry Index (BDI)</div><div class="value">3,229</div><div class="note"><span class="up">▲ +2.8%</span> 连续第二日大涨，创 9/28 以来新高；全周自 3,049 低点 V 型反转</div></div>
+        <div class="stat"><div class="label">Baltic Capesize Index (BCI)</div><div class="value">5,155</div><div class="note"><span class="up">▲ +4.0%</span>（+199 点）；海岬型日租金 <b>$43,253</b>（+$1,811），铁矿石需求强劲</div></div>
+        <div class="stat"><div class="label">Baltic Panamax Index (BPI)</div><div class="value">2,438</div><div class="note"><span class="up">▲ +1.6%</span> 创 9/4 以来新高；日租金 $21,946（+$346）</div></div>
+        <div class="stat"><div class="label">Baltic Supramax Index (BSI)</div><div class="value">1,846</div><div class="note"><span class="up">▲ +0.9%</span> 创 11/3 以来新高，中小船型全面跟涨</div></div>
+        <div class="stat"><div class="label">SCFI 集装箱指数（11/20）</div><div class="value">3,503.78</div><div class="note"><span class="down">▼ -1.92%</span> 连续第三周下跌；美西 $6,711/40ft（-5.6%）、美东 $8,776（-6.5%）</div></div>
+        <div class="stat"><div class="label">Drewry WCI（11/19）</div><div class="value">$4,176/40ft</div><div class="note"><span class="down">▼ -3%</span> 四周连跌，但 <span class="up">同比 +126%</span>；上海-纽约 $8,194（15周低点）</div></div>
+      </div>
+
+      <h3>📈 市场走势分析</h3>
+      <p>干散货市场本周上演<b>深 V 反转</b>：BDI 周一（12/1）一度跌至 3,049 的近一周低点（海岬型获利回吐 -2.2%），随后在大商所铁矿石期货<b>连续四个交易日上涨</b>的带动下强势反弹——周三 +3% 至 3,140，周四再涨 2.8% 至 3,229，刷新两个多月新高。核心驱动：① 中国钢厂 12 月原材料补库预期发酵，钢铁产量预期企稳 + 稳增长政策加码预期支撑矿价；② 海岬型日租金重返 <b>$43,000+</b>，大西洋/太平洋双洋货盘活跃；③ 巴拿马型受粮食与煤炭货盘支撑同步创阶段新高。集装箱市场则延续"淡季磨底"：SCFI 三连跌、WCI 四周连跌，跨太平洋航线领跌（上海-洛杉矶 12 周低点 $7,026），但亚洲-地中海逆势 +6%，船公司 12 月 GRI 与停航保价仍在博弈中。油轮市场 BDTI 维持 5,040 高位，霍尔木兹海峡油轮爆炸事件（12/3）再度为油运风险溢价加码。</p>
+
+      <h3>💰 船舶买卖（S&P）与二手船市场</h3>
+      <div class="news-item">
+        <div class="title">📦 12月 S&P 估值报告：海岬型二手船转售获利 $13M，散货+油轮双线成交活跃</div>
+        <div class="source">ShipsTrading Maritime Intelligence · 12/1</div>
+        <div class="summary">截至 11/30 的波罗的海收盘数据显示，BDI 3,079 + BDTI 5,040 的"双高"组合正推动二手船市场流动性爆发，单月<b>22 艘散货船与油轮</b>经中、日船厂完成确权成交。标志性案例：2012 年造 181,000-dwt 海岬型 <b>ASL OTS 2 以 $48M 成交</b>，卖家获利 $13M（市场日收益 &gt;$46k 支撑估值）；2011 年造 EVER ABILITY（青岛北海）以 $39.7M 售予韩国买家（舟山刚完成特检/坞修）。</div>
+      </div>
+      <div class="news-item">
+        <div class="title">🚢 日本二手散货船持续受捧：Kamsarmax/Panamax 成交密集</div>
+        <div class="source">ShipsTrading · 12月</div>
+        <div class="summary">日本船龄船成交活跃：88,233-dwt Kamsarmax CORONA JOYFUL（2003 年今治造）$11.8M；87,036-dwt MARINA（2006 年 IHI 造）$14.9M（特检至 2031 年）；76,602-dwt Panamax AH UNION（2003 年今治造）$11M。"日本 pedigree + 长特检周期"成为买家核心定价逻辑。</div>
+      </div>
+      <div class="news-item">
+        <div class="title">🏗️ 新造船逻辑：二手船价格倒挂刺激订单前置</div>
+        <div class="source">综合 Veson / S&P Global · 12月</div>
+        <div class="summary">此前市场已出现 5 年船龄 VLCC 评估价（$185M）比新造船（$145M）高出 $40M 的历史性倒挂；本轮海岬型二手船快速升值（ASL OTS 2 两年账面获利 $13M）正在重演同一逻辑——<b>即期高收益 → 二手船抢筹 → 船价倒挂 → 新造船订单前置</b>。中国船厂在超大型箱船与散货船领域的订单份额继续扩大，但 2027-28 年交付潮的供需逆转风险持续累积。</div>
+      </div>
+
+      <h3>📰 行业动态</h3>
+      <div class="news-item">
+        <div class="title">⚠️ 霍尔木兹海峡油轮爆炸，能源航运风险溢价再起</div>
+        <div class="source">Mitrade / 市场综合 · 12/4</div>
+        <div class="summary">12 月 3 日霍尔木兹海峡发生油轮爆炸事件，叠加中东局势持续紧张，战争险保费与绕航成本预期抬升。值得注意的是，当日油价不涨反跌（EIA 库存大增 330 万桶），"地缘冲击 vs 供需宽松"的拉锯将决定油轮运价的风险溢价走向。</div>
+      </div>
+      <div class="news-item">
+        <div class="title">🇨🇳 中国就欧盟 CBAM 扩容启动磋商，钢铁-航运链条再添变量</div>
+        <div class="source">SteelNews · 12/4</div>
+        <div class="summary">欧盟 12/1 决定将碳边境调节机制（CBAM）扩展至 417 种商品（2028 年起），中国商务部同日启动磋商调查。若中欧贸易摩擦升级，钢铁出口链（中国→欧洲钢材海运货盘）与相关件杂货航线或受冲击，值得干散货与件杂货船东跟踪。</div>
+      </div>
+
+      <div class="insight-box">
+        <b>💡 投资视角：</b>① 干散货：BDI 两月新高 + 海岬型 $43K 日租金，中国 12 月补库行情正在兑现，关注 BCI/BPI 结构性多头机会，但需警惕矿价上涨后钢厂利润压缩带来的需求反噬；② S&P 市场：二手船"高周转+高获利"窗口开启（$13M 单笔转售利润），船龄 10-15 年、特检周期长的日本造散货船是流动性最好的标的；③ 油轮：霍尔木兹事件 + BDTI 5,040 高位，油运股风险溢价交易仍具吸引力，但 EIA 库存大增提示基本面并非单边；④ 集装箱：SCFI 三连跌后关注 12 月 GRI 落地情况，欧线企稳信号或成班轮股左侧信号。
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ 财经 ============ -->
+  <div id="finance" class="section">
+    <div class="card">
+      <h2>📈 全球财经</h2>
+
+      <h3>🌎 美股：弱非农 + AI 交易动摇，12/4 三大指数齐跌</h3>
+      <table>
+        <tr><th>指数</th><th>12/4 收盘</th><th>当日</th><th>备注</th></tr>
+        <tr><td>标普 500</td><td>7,301.65</td><td class="down">▼ -1.41%</td><td>几乎全天处于负值区间；AI 权重股遭集中抛售</td></tr>
+        <tr><td>纳斯达克综合</td><td>≈24,203</td><td class="down">▼ -2.30%</td><td>跌幅为道指三倍，纳指 100 盘中一度 -2.7%；资金自 AI 概念轮动撤出</td></tr>
+        <tr><td>道琼斯工业</td><td>≈50,783</td><td class="down">▼ -0.73%</td><td>相对抗跌；前一日（12/3）刚终结七连涨（收 51,156.87，-0.20%）</td></tr>
+      </table>
+      <p>周五美股遭遇<b>"弱非农 + AI 信仰松动"</b>双杀：11 月非农就业报告意外疲软，叠加市场对 AI 资本开支回报的持续质疑，高估值科技股成为抛售中心；资金并未离开股市，而是向价值/防御板块轮动（道指跌幅仅为纳指 1/3）。债市方面，10 年期美债收益率回落至 <b>4.99%</b> 附近——交易员在弱就业数据后小幅下调加息押注，但 <b>12/8-9 FOMC 加息 25bp 仍是基准情形</b>（此前 CME FedWatch 概率一度 100%）。周中数据面其实偏强：初请失业金 18.1 万人创 1969 年以来新低、ISM 服务业 55.8 超预期——"就业强、非农弱"的数据打架，让下周 FOMC 的指引比决议本身更关键。此外，Rocket Companies（RKT）于 12/4 正式纳入标普 500。</p>
+
+      <h3>🛢️ 大宗商品</h3>
+      <div class="grid">
+        <div class="stat"><div class="label">黄金（现货）</div><div class="value">$3,770.90</div><div class="note"><span class="up">▲ +2.48%</span> 隔夜一度触及 $3,765；服务业就业收缩 + 霍尔木兹油轮爆炸双利多</div></div>
+        <div class="stat"><div class="label">白银</div><div class="value">$45.93</div><div class="note"><span class="up">▲ +3.82%</span> 11/27 以来最大单日涨幅，贵金属全线爆发</div></div>
+        <div class="stat"><div class="label">WTI 原油</div><div class="value">$84.36</div><div class="note"><span class="down">▼ -3.02%</span> EIA 库存 +330 万桶至 4.222 亿桶，压制地缘溢价</div></div>
+        <div class="stat"><div class="label">布伦特原油</div><div class="value">$92.94</div><div class="note"><span class="down">▼ -2.51%</span> 库存利空盖过霍尔木兹油轮爆炸的地缘冲击</div></div>
+      </div>
+      <p><b>宏观信号：</b>黄金在 10 年期美债收益率逼近 5.08%、下周加息预期浓厚的背景下逆势大涨近 2%，显示<b>避险与"滞胀对冲"需求正在压倒利率逻辑</b>——油价下跌缓解能源通胀担忧、服务业就业收缩（ISM 就业指数 48.9）暗示经济降温，为金价提供"双boost"。铁矿石方面，大商所期货连涨四日，中国补库预期 + 稳增长政策预期是核心支撑，但港口高库存与钢厂弱采购限制涨幅。</p>
+
+      <h3>₿ 加密货币：量子警告引爆暴跌，BTC 创两年新低</h3>
+      <div class="grid">
+        <div class="stat"><div class="label">Bitcoin</div><div class="value">$51,155.84</div><div class="note"><span class="down">▼ 单日 -12.4%</span> 创两年新低；较 12/1 的 $59,303 四日蒸发约 14%，市值 $1.33T</div></div>
+        <div class="stat"><div class="label">Ethereum</div><div class="value">$1,564.63</div><div class="note"><span class="up">▲ +$38.56</span> 相对抗跌（市值约 $2,330 亿）；但年内自 $5,000 高点已回撤近 70%</div></div>
+        <div class="stat"><div class="label">暴跌导火索</div><div class="value">NSA 量子警告</div><div class="note">美安全机构警告"AI 突破或威胁现有加密体系"，Anthropic 等科技巨头联署支持后量子迁移</div></div>
+        <div class="stat"><div class="label">关联冲击</div><div class="value">股币分化</div><div class="note">Strategy <span class="down">-15.49%</span>、Coinbase <span class="down">-9.92%</span>；网络安全股逆势暴涨 PANW <span class="up">+14.17%</span></div></div>
+      </div>
+      <p>加密市场遭遇 2026 年以来最惨烈单日：美国安全机构就"AI 发现可能威胁当今加密体系"发出警告，Anthropic 与多家科技巨头公开背书，呼吁为量子计算时代提前做好加密迁移准备——市场将其解读为<b>现有公链加密体系的生存性风险</b>，BTC 单日重挫逾 12% 击穿 $52,000，创两年新低；加密概念股同步崩盘（Strategy -15.49%、Coinbase -9.92%）。讽刺的是，同一则警告让网络安全板块狂欢：Palo Alto Networks 大涨 14.17%。Cloudflare CEO 亦公开表示"AI 可能才是互联网安全的真正威胁"。</p>
+
+      <h3>🏦 宏观与政策日历</h3>
+      <div class="news-item">
+        <div class="title">📅 12/8-9 FOMC：加息 25bp 几乎板上钉钉，分歧在"加多少、说多鹰"</div>
+        <div class="source">Chase / J.P. Morgan WM · 12月</div>
+        <div class="summary">市场几乎完全定价 12 月加息 25bp（概率一度 99-100%，弱非农后小幅回落），约 10% 概率加息 50bp。美联储理事 Waller 称 50bp"恐怕有必要"、要"shock people"；纽约联储 Williams 则倾向渐进。核心 CPI 三个月年化 3.7%，通胀连续两份报告走强是加息底气。本次会议将发布最新点阵图——9 月点阵图显示 18 位委员中 16 位预期年内再加息一次，2026/2027 年利率中位数均为 4.1%。美联储主席 Warsh 不提供前瞻指引，点阵图与发布会措辞将决定 2027 年路径定价。市场另预期 2027 年还有约 56% 概率再加息三次。</div>
+      </div>
+      <div class="news-item">
+        <div class="title">📉 本轮加息周期复盘：标普自 9 月首次加息以来 -4.5%</div>
+        <div class="source">ChartingLens · 11/29</div>
+        <div class="summary">历史规律显示：1994 年以来六轮加息周期中，首次加息后 3 个月标普有 5 次下跌，但 12 个月后多数收高（2022 年除外）。本轮 9 月首次加息以来标普已回调 4.5%——若历史重演，"加息落地后的 3 个月"仍是震荡消化期，但 12 个月维度不必过度悲观。</div>
+      </div>
+
+      <div class="risk-box">
+        <b>⚠️ 风险提示：</b>① 下周 FOMC 若加息 50bp 或点阵图大幅上移，股债双杀风险将兑现（10Y 已逼近 5%）；② BTC 击穿 $52,000 后技术面进入无人区，量子叙事若持续发酵，加密市场去杠杆远未结束；③ "弱非农 vs 强初请"数据矛盾，若 12 月数据重新走强，滞胀定价将同时打击股、债、金以外的所有资产；④ 油价库存利空与地缘利多拉锯，能源板块波动率将维持高位。
+      </div>
+      <div class="insight-box">
+        <b>💡 配置思路：</b>① 黄金 $3,765-3,785 区间突破在即，"滞胀+地缘"双逻辑下仍是核心对冲仓位，银价弹性更大；② 美股高低切换：减配高估值 AI 权重、增配网络安全（量子迁移直接受益：PANW 等）与防御性价值股；③ 加密不接飞刀：等待 BTC 在 $50,000 整数关口企稳信号，量子迁移若成为行业共识，长期反而利好完成升级的头部公链；④ FOMC 前降低组合久期与杠杆，事件落地后再加仓。
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ 时政 ============ -->
+  <div id="politics" class="section">
+    <div class="card">
+      <h2>📰 时政要闻</h2>
+
+      <h3>🔥 今日头条</h3>
+      <div class="news-item">
+        <div class="title">🇰🇵 金正恩 44 年来首次访华落幕，中朝敲定经贸与跨境基建合作</div>
+        <div class="source">Modern Diplomacy / 朝中社 · 12/4</div>
+        <div class="summary">金正恩 12 月 2 日结束首次正式访华（朝鲜领导人 44 年来首次），习近平宣布达成多项重要共识，涵盖经贸合作与跨境基础设施。时点耐人寻味——数周后中美元首将在迈阿密 G20 峰会期间会面，北京在"特习会"前先巩固平壤这一战略侧翼；俄朝走近背景下，中朝此番靠近既是对冲也是筹码。分析指出，中朝走近并不削弱埃及等全球南方国家的外交空间，各条地缘线正并行重构。</div>
+      </div>
+      <div class="news-item">
+        <div class="title">🤝 美欧第八次"中国议题对话"举行，角色悄然互换</div>
+        <div class="source">EEAS / 美国务院 / SCMP · 12/3</div>
+        <div class="summary">12 月 3 日，美欧在布鲁塞尔举行第八次对华政策对话（两年多来首次），双方共享对华战略评估并承诺深化合作。与拜登时代"美国推着欧洲搞经济安全"不同，如今<b>布鲁塞尔自认"团结在清醒的对华战略之后"，而华盛顿被批"信号混乱"</b>——特朗普政府对欧加征关税、对乌政策摇摆、甚至重提格陵兰，让欧洲对跨大西洋同盟的信任大打折扣。对话前一天，美欧中还举行了三方外长级接触。</div>
+      </div>
+      <div class="news-item">
+        <div class="title">⚖️ 中国就欧盟 CBAM 扩容启动贸易壁垒调查，中美欧碳关税战三线升温</div>
+        <div class="source">SteelNews · 12/4</div>
+        <div class="summary">欧盟 12/1 决定将碳边境调节机制（CBAM）从 2028 年起扩至 417 种新增商品，中国商务部同日启动磋商，要求企业在 12/31 前就"CBAM 是否构成贸易壁垒、应采取何种反制"提交证据——问题措辞几乎逐字对应中国法律对贸易壁垒的定义，正式立案只差一步。此前美国 USTR 已于 10 月公开征求意见，俄罗斯已诉至 WTO。同时美国对欧"结构性产能过剩"新关税方案悬而未决（12/31 到期，否则欧方可能中止对美钢铝关税减让），美对钢铝本身的 50% 关税仍未松动。<b>碳关税正在取代钢铝关税，成为跨大西洋与中欧贸易的新战场。</b></div>
+      </div>
+
+      <h3>🌍 分区域动态</h3>
+      <table>
+        <tr><th>区域</th><th>要点</th></tr>
+        <tr><td><b>中国</b></td><td>双线落子：对朝接待金正恩（44 年首次）锁定半岛筹码；对欧就 CBAM 启动反制程序，为 G20 前的中欧博弈定调。ICAS 旗舰报告总结 2026 年中美关系：11 月《经贸联合安排》+ 北京/华盛顿元首互访稳住基本盘，2027 年焦点转向经济再平衡与科技优势争夺。</td></tr>
+        <tr><td><b>美国</b></td><td>特朗普开启峰会季行程：先在马尼拉出席东盟峰会并计划举行 Quad 领导人会议（安抚日印），随后深圳 APEC、迈阿密 G20 连续两场"特习会"（2026 年第三、四次）。其本人提出"无核化"与"结束伊朗战争"两大优先议题，乌克兰议题被边缘化引发欧洲焦虑。</td></tr>
+        <tr><td><b>欧洲</b></td><td>被排除在深圳三方峰会外后加速"战略自主"：一边与美国重启对华对话对冲华盛顿的不确定性，一边承受美方"结构性产能过剩"关税威胁；CBAM 扩容（417 种商品）是欧盟手中少数硬牌，但中美俄同步反制令其投鼠忌器。</td></tr>
+        <tr><td><b>中东</b></td><td>霍尔木兹海峡油轮爆炸（12/3）再度敲响能源航运安全警钟；特朗普将"结束伊朗战争"列入峰会优先议程，若兑现将重塑海湾风险溢价与油运格局。</td></tr>
+        <tr><td><b>东亚</b></td><td>半岛进入活跃期：金正恩访华 + 特朗普多次表达再会意愿 + 俄朝军事合作深化，三方拉扯下，G20 前后的任何双边接触都可能触发区域资产（韩元、日股、军工）波动。</td></tr>
+      </table>
+
+      <h3>🔍 深度分析：G20 前的"筹码收集赛"与贸易新战场</h3>
+      <p>迈阿密 G20 前最后一个月，各主要力量都在往谈判桌上搬筹码：<b>中国</b>左手半岛（金正恩访华）、右手反制（CBAM 调查），在"特习会"前把可交易资产最大化；<b>美国</b>用东盟+Quad+APEC+G20 的密集行程重申印太存在，同时对欧挥舞"产能过剩"关税大棒——筹码更多是双边的而非全球的；<b>欧洲</b>最尴尬：安全上依赖美国、贸易上被中美双打、碳规则上被三国围堵，"战略自主"口号下是实质性的影响力流失。最值得市场重视的结构变化是<b>碳关税（CBAM）正在接棒钢铝关税成为贸易摩擦的主轴</b>——它表面是气候政策，实质是产业竞争力与规则制定权之争；若中美欧三线碳关税战成型，出口链（钢铁、铝、化工、航运）的合规成本与货盘流向都将重估，这比任何单一关税清单的影响都更深远。</p>
+    </div>
+  </div>
+
+  <!-- ============ AI/机器人 ============ -->
+  <div id="ai" class="section">
+    <div class="card">
+      <h2>🤖 AI 与机器人</h2>
+
+      <h3>🔥 本周头条</h3>
+      <div class="news-item">
+        <div class="title">🔓 NVIDIA 发布 GR00T 2 并全栈开源：20 亿参数世界-动作模型，12 月放出权重</div>
+        <div class="source">Humanoids Daily · 12月</div>
+        <div class="summary">NVIDIA 在 CoRL 大会由 Jim Fan 压轴发布 GR00T 2——20 亿参数世界-动作模型（World-Action Model），单次扩散同时生成未来视频帧与机器人动作：<b>每个任务仅 1 次演示即达 71% 平均成功率，5 次演示 + RTX 5090 上 30 分钟微调后达 95%</b>。配套开源矩阵堪称"机器人界大礼包"：GR00T 2 Turbo 轻量版与跨本体迁移配方（12 月放出）、SimFoundry 真实-仿真管线 1.0、ASPIRE 智能体框架、Human-1M-100K（10 万小时第一人称人类视频，Hugging Face 已上线）、UMI 夹爪/DexUMI 外骨骼/柔性颈部硬件图纸——"现在你可以在车库里造出来"。富士康、西门子、Nexuni、MicroAGI 已在工厂、洗衣与线缆处理场景测试。</div>
+      </div>
+      <div class="news-item">
+        <div class="title">🧠 OpenAI 解散机器人团队：通用模型 GPT-6 Astra 直接"接管"机器人</div>
+        <div class="source">Fortune / MLQ.ai · 11月（持续发酵）</div>
+        <div class="summary">OpenAI 将机器人研究团队并入 Mark Chen 领导的研究部门、应用与硬件团队并入 Greg Brockman 的 Applied 组织。底气来自 NVIDIA 的一项研究：<b>GPT-6 Astra 驱动的智能体在仿真操作基准拿下 74.8%，碾压最佳专用机器人模型的 51.0%</b>，且单任务成本仅 $36。OpenAI 强调机器人仍是长期核心（Altman 目标 2027 年公开演示自研人形），但"最好的机器人大脑就是更大的通用大脑"这一赌注，让所有训练领域专用模型的机器人初创"命悬一线"。背景压力：上季度运营亏损 $109 亿，2027 年初 IPO 在即。</div>
+      </div>
+      <div class="news-item">
+        <div class="title">🏭 Google 人形机器人奔驰产线达 96% 成功率，Gemini Robotics 2.5 代际跃升</div>
+        <div class="source">Physical AI Podcast / Unite.AI · 11月</div>
+        <div class="summary">Google DeepMind 将 Apptronik Apollo 2 人形机器人部署至奔驰匈牙利与德国工厂，自主从料箱分拣金属支架并按车辆排序，<b>准确率 96%</b>（未披露托盘数与人工干预频率）。官方数据还显示 Gemini Robotics 2.5 相比 7 月版 2.0 在 200+ 任务上成功率提升 30-100%、速度快 20-30%（合工具箱盖 0%→93%、夹子装糕点 5%→100%）——三个月内"从不会到通常会"。DeepMind 同步开源机器人安全基准 ASIMOV-Jailbreak。</div>
+      </div>
+
+      <h3>⚡ 跨界重磅：NSA 量子加密警告——AI 安全议题首次击穿资本市场</h3>
+      <div class="news-item">
+        <div class="title">🚨 "AI 突破或威胁现有加密体系"：Anthropic 等巨头联署支持 NSA 后量子迁移呼吁</div>
+        <div class="source">Fortune / 市场综合 · 12/4</div>
+        <div class="summary">美国安全机构警告 AI 的数学发现能力可能危及当今公钥加密体系，Anthropic 与多家科技巨头公开背书，呼吁提前启动后量子加密（PQC）迁移。市场反应立竿见影：BTC 单日 -12% 创两年新低，Strategy -15.49%、Coinbase -9.92%；网络安全板块狂欢，Palo Alto Networks +14.17%。Cloudflare CEO 直言"AI 可能才是互联网安全的真正威胁"。<b>这是 AI 安全叙事第一次以"系统级风险"形式直接重定价两个万亿级市场（加密 + 网安）。</b></div>
+      </div>
+
+      <h3>🏢 巨头与产业动态</h3>
+      <table>
+        <tr><th>公司</th><th>动态</th></tr>
+        <tr><td><b>NVIDIA</b></td><td>GR00T 2 全栈开源（权重 12 月放出）+ Human-1M-100K 数据集 + 硬件图纸；此前黄仁勋辞职 33 年后又于 11/23 回归的戏剧化插曲已平息，市场焦点回到"机器人卖铲人"逻辑。</td></tr>
+        <tr><td><b>OpenAI</b></td><td>机器人团队二次解散并入通用研究；自研人形 2027 年演示；上季度运营亏损 $109 亿，2027 年初 IPO 传闻升温；Astra 系列霸榜多个机器人基准但精密插装仍是短板（2/20）。</td></tr>
+        <tr><td><b>Google</b></td><td>Gemini Robotics 2.5 落地奔驰产线；低价版 Gemini 4 Hydrogen 反超专用模型 ER 2；开源 ASIMOV-Jailbreak 安全基准——"通用模型 + 安全护栏"双管齐下。</td></tr>
+        <tr><td><b>Anthropic</b></td><td>Claude Fable 5.2 在 RoboDojo 双臂仿真基准 64.9%（Astra 自测 29.8%）；联署 NSA 后量子迁移呼吁，把 AI 安全话语权转化为政策影响力。</td></tr>
+        <tr><td><b>优必选/中国链</b></td><td>UBTECH 签下 400 台 U1 Pro 人形机器人供应协议（上海永达控股，2026 年底前首批交付）；新华社 × UBTECH 发布全球首批仿生机器人新闻主播；宇树创始人王兴兴称 GPT-6 测试让其对具身智能更乐观。</td></tr>
+        <tr><td><b>Neura Robotics</b></td><td>与 E.ON、enviaM 合作将 4NE1 人形机器人部署至变电站巡检与高危维护；训练依托慕尼黑机场 2,300㎡ TUM RoboGym（动捕+遥操作+sim-to-real），2027 年实地试验——能源基建成为人形机器人最现实的 B 端场景。</td></tr>
+      </table>
+
+      <h3>🔍 深度分析：范式之争落定 + 安全议题"出圈"</h3>
+      <p>过去两周的两件事为"通用 vs 专用"之争写下阶段性结论：OpenAI 用 74.8% vs 51.0% 的基准差解散专用团队，Google 用更便宜的通用 Hydrogen 取代专用 ER 2——<b>前沿实验室已集体押注"通用大模型直接当机器人大脑"</b>。但冷水同样清晰：Astra 弹得了钢琴塞不进洗衣机，零训练查找表距最佳模型仅 6 分，基准泡沫未消。产业层面的真正分水岭在<b>数据与场景</b>：NVIDIA 的 10 万小时人类视频 + 开源硬件、Neura 的变电站数据飞轮、UBTECH 的 400 台商用订单，都在回答"谁拥有真实世界数据闭环"。而本周最大的黑天鹅来自场外——NSA 量子警告证明 <b>AI 的"能力外溢"已开始重定价非 AI 资产</b>（加密暴跌、网安暴涨），AI 安全从伦理议题变为交易信号。投资视角：① 确定性仍在"卖铲人"（NVIDIA 全栈、传感器/执行器）；② 网安（PQC 迁移）成为 AI 主题的新分支；③ 中国量产链（UBTECH 订单、宇树供应链）是稀缺兑现标的；④ 对纯"机器人模型"初创保持警惕——通用模型的碾压才刚刚开始。</p>
+
+      <div class="highlight-box">
+        <b>📌 关注标的（AI 概念）：</b>NVDA（GR00T 2 开源生态 + 机器人全栈）、网络安全板块（PANW 等，后量子迁移直接受益，+14.17% 只是预演）、存储链（美光/希捷/西数）、UBTECH 供应链（400 台订单兑现）、阿里（Qwen 开源生态）、宇树映射（A 股）。回避：高估值且无量产订单的纯人形概念股、未完成后量子升级的加密资产。
+      </div>
+    </div>
+  </div>
+
+  </div>
+
+  <div class="footer">
+    <p>📅 <a href="daily-2026-12-01.html">← 12月1日</a> | 每日资讯简报 | 2026-12-05</p>
+    <p>简报由 AI 自动生成（Tavily 深度检索 + 多源交叉验证），资讯仅供参考，不构成投资建议</p>
+  </div>
+
+  <script>
+    function showSection(id, btn) {
+      document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+      document.querySelectorAll('.nav button').forEach(b => b.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      btn.classList.add('active');
+      window.scrollTo({top:0, behavior:'smooth'});
+    }
+  </script>
+</body>
+</html>
