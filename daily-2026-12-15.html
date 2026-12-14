@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日深度简报 · 2026年12月15日</title>
+<meta name="description" content="2026年12月15日每日深度简报：航运、财经、时政、AI与机器人全维度分析。">
+<style>
+  :root{
+    --bg:#0d1117;--card:#161b22;--card2:#1c2330;--border:#2d333b;
+    --text:#e6edf3;--muted:#8b949e;--accent:#58a6ff;
+    --up:#3fb950;--down:#f85149;--gold:#d29922;--purple:#bc8cff;--cyan:#39c5cf;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.72;padding:20px}
+  .wrap{max-width:1120px;margin:0 auto}
+  header{text-align:center;padding:38px 22px;border:1px solid var(--border);border-radius:18px;background:linear-gradient(135deg,#161b22 0%,#182236 55%,#121826 100%);margin-bottom:24px}
+  header h1{font-size:30px;letter-spacing:2px}
+  header .date{color:var(--muted);margin-top:10px;font-size:14px}
+  header .tags{margin-top:15px}
+  header .tag{display:inline-block;padding:4px 12px;margin:3px;border-radius:20px;font-size:12px;border:1px solid var(--border);color:var(--muted);background:rgba(255,255,255,.02)}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px;margin-bottom:24px;box-shadow:0 10px 30px rgba(0,0,0,.16)}
+  .card h2{font-size:21px;margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid var(--border)}
+  .card h3{font-size:16px;margin:22px 0 10px;color:var(--accent)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:14px 0}
+  .metric{background:var(--card2);border:1px solid var(--border);border-radius:12px;padding:14px;text-align:center;min-height:104px}
+  .metric .label{font-size:12px;color:var(--muted)}
+  .metric .value{font-size:21px;font-weight:800;margin:5px 0}
+  .metric .chg{font-size:13px}
+  .up{color:var(--up)}.down{color:var(--down)}.flat{color:var(--muted)}.gold{color:var(--gold)}.purple{color:var(--purple)}.cyan{color:var(--cyan)}
+  table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0}
+  th,td{padding:10px;text-align:left;border-bottom:1px solid var(--border);vertical-align:top}
+  th{color:var(--muted);font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.4px}
+  tr:hover td{background:rgba(88,166,255,.04)}
+  ul{padding-left:21px}
+  li{margin:9px 0}
+  .hl{background:var(--card2);border-left:3px solid var(--accent);padding:15px 17px;border-radius:0 12px 12px 0;margin:15px 0;font-size:14px}
+  .hl.gold{border-left-color:var(--gold)}.hl.red{border-left-color:var(--down)}.hl.green{border-left-color:var(--up)}.hl.purple{border-left-color:var(--purple)}.hl.cyan{border-left-color:var(--cyan)}
+  .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+  .mini{background:var(--card2);border:1px solid var(--border);border-radius:12px;padding:16px}
+  .mini h4{font-size:14px;margin-bottom:8px;color:var(--text)}
+  .src{color:var(--muted);font-size:12px;margin-top:12px}
+  .note{font-size:12px;color:var(--muted);margin-top:10px}
+  footer{text-align:center;color:var(--muted);font-size:12px;padding:26px 10px 10px}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .divider{height:1px;background:var(--border);margin:22px 0}
+  .pill{display:inline-block;border:1px solid var(--border);border-radius:999px;padding:2px 9px;font-size:12px;color:var(--muted);margin:2px 4px 2px 0;background:rgba(255,255,255,.02)}
+  @media(max-width:640px){body{padding:12px}.card{padding:20px}header h1{font-size:24px}.metric .value{font-size:18px}th,td{font-size:12px;padding:8px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>📊 每日深度简报</h1>
+  <div class="date">2026年12月15日 星期二 · 新加坡时间 07:00 · 数据截至 12月14日G20首日与欧美股市收盘 / 12月14日BDI / 12月11日SCFI与12月10日WCI / 12月14日Oracle盘后财报 / 12月15日07:00加密现货</div>
+  <div class="tags">
+    <span class="tag">🚢 航运</span><span class="tag">📈 财经</span>
+    <span class="tag">📰 时政</span><span class="tag">🤖 AI/机器人</span>
+    <span class="tag">🔗 GitHub Pages: daily-briefing</span>
+  </div>
+</header>
+
+<!-- ============ 摘要 ============ -->
+<div class="card">
+  <h2>🧭 今日总览</h2>
+  <div class="cols">
+    <div class="mini">
+      <h4>市场主线：美股失守7,000点，Oracle“营收爆表、现金失血”折射AI基建大考，加密全线急跌</h4>
+      <ul>
+        <li>美股周一（12/14）高开低走：S&amp;P 500 收跌 <b>1.15%</b> 至 <b>6,984.58</b>（失守7,000点整数关口），Nasdaq 跌 <b>1.18%</b> 至 <b>23,308.75</b>，Dow 跌 <b>1.01%</b>（-494点）至 <b>48,499.55</b>；VIX 反弹 <b>5.85%</b> 至 <b>24.61</b>。盘后甲骨文（Oracle）Q2营收同比+38%至 <b>$221亿</b>、云基建（OCI）+146%至 <b>$100亿</b>，但单季资本开支高达 <b>$308亿</b>、自由现金流 <b>-$244亿</b> 远逊预期，盘后涨幅由7%收窄至约2.6%。</li>
+        <li>加密市场显著下挫：周二07:00（SGT）BTC报 <b>$45,220</b>（24h <b>-5.36%</b>），ETH报 <b>$1,372.33</b>（<b>-6.84%</b>），恐惧与贪婪指数降至 <b>6（极度恐惧）</b>。黄金跌 <b>1.53%</b> 至 <b>$3,686.50/oz</b>，白银期货跌2.7%至 <b>$42.12/oz</b>；WTI原油微涨0.14%至 <b>$77.31/桶</b>，Brent反弹0.5%至 <b>$85.18/桶</b>。</li>
+        <li>航运延续分化：BDI（12/14）三连阴跌至 <b>3,239</b>（-0.25%，12/3以来新低），巴拿马型（BPI -1.7%至2,430）拖累指数，但海岬型止跌回升（BCI +0.2%至5,082，日租 <b>$42,584</b>），Supramax（1,951）续创2022年7月以来新高。美国港口10月吞吐量创纪录（241万TEU，+16.3%），关税抢运与拥堵支撑集运运价。</li>
+      </ul>
+    </div>
+    <div class="mini">
+      <h4>政经雷达：特朗普宣布俄乌圣诞停火，特习晚宴今晚登场，中国11月数据今日10:00揭晓</h4>
+      <ul>
+        <li>G20迈阿密峰会首日（12/14），特朗普在开幕式宣布新增 <b>12月24—26日圣诞节全面停火</b>（叠加此前新年及1月7日东正教圣诞停火），并达成 <b>3,400名俄乌士兵战俘交换</b>；普京视频连线发言，英国首相Burnham称将“留在会场内谴责俄入侵”。</li>
+        <li>今日（周二）两大重磅事件：① <b>上午10:00（北京时间）中国国新办发布11月经济数据</b>（工业增加值、社零、固投），检验“生产强、内需弱”格局；② <b>美东周二晚特朗普与习近平在海湖庄园举行年内第四次会晤晚宴</b>（新加坡时间周三上午），聚焦1月10日到期的贸易休战续期与AI治理，白宫提前定调“社交性质、无重大公告预期”。</li>
+        <li>习近平在G20全会呼吁“不受阻碍的贸易”，会前分别会见德国总理默茨与欧盟领导人，中方将德国Sindlhauser Materials移出出口管制清单。欧元跌至21个月低位，市场以99%概率定价ECB周四加息25bp至 <b>2.75%</b>，BoJ周五加息至 <b>1.50%</b> 概率达96%—98%。</li>
+        <li>AI产业：OpenAI推出 <b>Skydive</b> 实时桌面操控接口（响应最高提速26倍），但WSJ披露其Q4订阅与企业收入仍滞后、私募融资估值承压；Anthropic今日迎来 <b>3.03亿股限售股解禁</b>（12/21纳入纳指100），并被曝自研机器人硬件；美参议员要求撤销英伟达对华及东南亚出口许可，周四Lutnick听证成焦点。</li>
+      </ul>
+    </div>
+  </div>
+  <div class="hl gold"><b>一句话判断：</b>本周全球资产进入“中国数据验证 + 特习晚宴外交 + 欧英日央行同步加息”的密集兑现期。Oracle财报印证了AI算力需求的真实爆发，但-$244亿的单季自由现金流也敲响了“债务驱动扩张”的警钟——在10年期美债收益率逼近4.86%、加密市场陷入极度恐惧（指数6）的背景下，市场正无情地将估值从“宏大叙事”切换至“自由现金流与资产负债表质量”。实物端，中国今日工业与铁矿数据将决定干散货海岬型能否在3,200点上方重拾升势。</div>
+</div>
+
+<!-- ============ 时政 ============ -->
+<div class="card">
+  <h2>📰 时政要闻</h2>
+
+  <h3>🔥 头条：G20迈阿密峰会首日——特朗普宣布俄乌圣诞停火，今晚“特习晚宴”聚焦休战续期</h3>
+  <ul>
+    <li><b>峰会开幕与俄乌停火突破：</b>二十国集团（G20）领导人峰会12月14—15日在特朗普国家Doral高尔夫度假村举行，系美国17年来首次主办。普京通过视频连线发言（外长拉夫罗夫现场出席但未参加领导人全家福合影），乌克兰未获邀。特朗普在开幕致辞中宣布，除此前敲定的新年及1月7日东正教圣诞节停火外，俄乌新增 <b>12月24、25、26日三天圣诞节全面停火</b>，并已达成 <b>3,400名俄乌战俘交换</b>。英国首相Andy Burnham表示不会退场抗议，而将“留在会场内明确谴责俄罗斯非法入侵并要求立即停火”。克宫发言人佩斯科夫称，普京视频讲话聚焦经济议题，对西方圣诞节停火提议“将在准备好时作出回应”。</li>
+    <li><b>今日焦点：海湖庄园“特习晚宴”：</b>特朗普定于 <b>美东时间周二（12月15日）晚</b> 在海湖庄园宴请习近平主席（新加坡时间周三上午），为今年第四次面对面会晤。白宫高级官员定性为“社交性质、相对无脚本”，不预期重大联合公告；核心议题包括 <b>1月10日到期的贸易与稀土休战能否续期</b>、中国采购美国农产品、AI治理，以及特朗普提及的“向中国输送原油进行炼化”的能源合作设想。法国兴业银行全球首席经济学家魏尧点评：“特习会将维持贸易休战，但不会缓解技术紧张”，国会围绕Nvidia芯片走私的调查与《国防授权法案》（NDAA）仍构成摩擦源。</li>
+    <li><b>习近平呼吁“不受阻碍的贸易”，中欧场边外交密集：</b>习近平在全会发言中反对保护主义，呼吁维护开放包容的全球贸易。会前他分别会见了德国总理默茨与欧盟委员会主席冯德莱恩、欧洲理事会主席科斯塔。中方在默茨会晤后宣布将德国Sindlhauser Materials移出出口管制清单；习近平对欧方表示“中国不是欧洲问题的根源”，视欧盟为伙伴而非竞争对手。欧方则要求在市场准入、公平竞争与供应链可靠性上取得“切实持久成果”（目前欧盟对华贸易逆差约每日10亿欧元），并敦促中方推动俄乌可信和平路径。</li>
+    <li><b>其他场边动态：</b>特朗普周一晚在海湖庄园设G20领导人晚宴，马斯克、Sam Altman、Dario Amodei、Sundar Pichai、Tim Cook等科技与AI巨头，以及洛马、雪佛龙、黑石CEO悉数出席；此前特朗普已与越南签署双边贸易协议，并有望宣布与印度的贸易“实质完成”。加拿大（年底50%汽车关税大限临近）与墨西哥亦寻求在USMCA审查前沟通。</li>
+  </ul>
+  <div class="hl red"><b>影响研判：</b>俄乌圣诞停火与战俘交换有助于阶段性压制欧洲天然气与小麦的尾部风险溢价，但克宫尚未正式确认12月24—26日停火细节，且拉夫罗夫缺席全家福合影显示俄欧对立依旧。对今晚的特习晚宴，市场应将其视为“防止1月10日休战破裂的保险”，而非“科技股出口管制松绑的信号”；在周四Lutnick国会听证前，半导体与AI算力链仍面临“ headline 扰动大于实质利好”的高波动格局。</div>
+
+  <h3>🇨🇳 中国政经：今日10:00公布11月经济数据，政策“靠前发力”静待内需验证</h3>
+  <div class="cols">
+    <div class="mini">
+      <h4>今日10:00国新办发布会：工业与社零分化</h4>
+      <ul>
+        <li>国务院新闻办公室定于今日（12/15）上午10:00举行新闻发布会，公布11月规模以上工业增加值、社会消费品零售总额、固定资产投资及城镇调查失业率。市场一致预期工业增加值同比 <b>+4.8%—4.9%</b>（10月为+4.8%），而社零同比仅约 <b>+0.8%</b>。</li>
+        <li>先行数据显示：11月CPI同比回落至 <b>0.6%</b>（核心CPI稳定于0.8%），以美元计出口同比大增 <b>30.2%</b>（AI与绿色科技产品驱动），进口同比+41.8%（主要受价格因素推动）。数据将直接指引铜、铁矿石、人民币汇率及A股消费/地产链走势。</li>
+      </ul>
+    </div>
+    <div class="mini">
+      <h4>产业与政策：NEV渗透率创新高，降准降息预期升温</h4>
+      <ul>
+        <li>乘联会（CPCA）数据：11月乘用车零售171.7万辆（同比-22.9%，受高油价与补贴规则调整冲击燃油车），但NEV零售渗透率达 <b>72.6%</b>，其中纯电零售创纪录达89.9万辆；12月首周NEV零售同比重回 <b>+10%</b> 增长。</li>
+        <li>继中央经济工作会议后，周末国常会强调宏观政策<b>“靠前发力”</b>，央行明确<b>“降准降息并用”</b>，专项债支持清理政府拖欠民企账款。若今日社零显著弱于预期，市场对年初LPR/MLF调降与财政加码的预期将进一步升温。</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>🌍 欧洲、中东与其他全球动态</h3>
+  <ul>
+    <li><b>超级央行周与欧元弱势：</b>欧元兑美元跌至 <b>21个月低位</b>，尽管ECB周四加息25bp至2.75%已被定价99%，但“买预期卖事实”及欧美利差扩大压制欧元；Rabobank警告若紧缩维持过久恐导致政策超调。英国周二公布10月就业数据，周三公布11月CPI。</li>
+    <li><b>中东局势：</b>伊朗战争进入第10个月，特朗普在G20开幕式上表示“希望把伊朗问题和俄乌问题都解决掉”，海湾国家领导人正于场边施压。沙特王储MBS因也门胡塞武装持续袭击而缺席现场峰会；美国对伊海上封锁持续，此前已确认波斯湾及霍尔木兹海峡发生157起商船海事事件。</li>
+  </ul>
+
+  <h3>🧭 地缘政治如何传导到市场</h3>
+  <table>
+    <thead><tr><th>事件线</th><th>直接资产</th><th>二阶影响</th><th>观察指标</th></tr></thead>
+    <tbody>
+      <tr><td>中国11月经济数据（今日12/15 10:00）</td><td>铜/铁矿、人民币汇率、A股/港股消费与地产链</td><td>社零疲弱倒逼年初降准降息与财政前置、清欠账款改善民企现金流</td><td>工业增加值与社零实际值、铁矿补库与高炉开工率</td></tr>
+      <tr><td>特习海湖庄园晚宴（美东12/15晚）</td><td>离岸人民币、A股/港股科技、大豆/农产品、稀土磁材</td><td>1月10日贸易休战短期续期、能源与农产品采购，但芯片管制不松绑</td><td>晚宴后双方表态、休战延期时长（预期约2个月）</td></tr>
+      <tr><td>俄乌12/24—26圣诞停火 + 3,400人换俘</td><td>欧洲天然气、小麦/玉米、防务股、东欧货币</td><td>停火能否延长为持久和平框架、欧盟第22轮对俄制裁与战后重建预期</td><td>克宫正式确认细节、12月底前线执行与布鲁塞尔安全会议</td></tr>
+      <tr><td>超级央行周（ECB/BoE周四、BoJ周五）</td><td>欧元、日元、全球债券、成长股与加密资产</td><td>全球无风险利率中枢抬升、日元套息交易（Carry Trade）平仓波动</td><td>ECB/BoE投票分歧、植田和男发布会指引、美国11月PPI/零售</td></tr>
+    </tbody>
+  </table>
+  <p class="src">来源：Reuters、CNN、DW、France24、Fox News、ABC News、Jerusalem Post、China SCIO、BNP Paribas EcoNews、Brown Brothers Harriman、CPCA/CnEVPost、新华社。</p>
+</div>
+
+<!-- ============ 航运 ============ -->
+<div class="card">
+  <h2>🚢 航运板块</h2>
+
+  <h3>📌 核心指数卡片</h3>
+  <div class="grid">
+    <div class="metric"><div class="label">BDI · 12/14收盘</div><div class="value down">3,239</div><div class="chg down">-8点 / -0.25% · 三连阴（12/3来新低）</div></div>
+    <div class="metric"><div class="label">Capesize BCI · 12/14</div><div class="value up">5,082</div><div class="chg up">+10点 / +0.2% · 日租 $42,584</div></div>
+    <div class="metric"><div class="label">Panamax BPI · 12/14</div><div class="value down">2,430</div><div class="chg down">-43点 / -1.7% · 日租 $21,868</div></div>
+    <div class="metric"><div class="label">Supramax BSI · 12/14</div><div class="value up">1,951</div><div class="chg up">+1点 / +0.1% · 2022/7以来新高</div></div>
+    <div class="metric"><div class="label">SCFI · 12/11发布</div><div class="value up">3,716.63</div><div class="chg up">+3.03% · 连涨三周</div></div>
+    <div class="metric"><div class="label">Drewry WCI · 12/10</div><div class="value up">$4,358/FEU</div><div class="chg up">+1% WoW · 亚欧强/跨太弱</div></div>
+  </div>
+  <p class="note">注：BDI/BCI/BPI/BSI为12月14日（周一）伦敦波罗的海交易所收盘；SCFI（及CCFI 1,917.29）为上海航运交易所12月11日发布（下期12/18）；WCI为Drewry 12月10日周度评估。今日中国11月工业数据与波罗的海周一收盘价将共同决定短期干散货情绪。</p>
+
+  <h3>🚢 干散货：海岬型企稳回升，巴拿马型连跌拖累BDI至一周低位</h3>
+  <ul>
+    <li>BDI周一再跌 <b>8点（-0.25%）</b> 至 <b>3,239</b>，创12月3日以来新低，巴拿马型的跌幅抵消了海岬型与Supramax的微涨。</li>
+    <li><b>Capesize（BCI +0.2% 至 5,082，日租 +$84 至 $42,584/日）：</b>在连续两日回调后企稳反弹，显示3,200点上方船东挺价意愿仍强。但基本面压制未消——周一铁矿石期货跌至阶段新低，中国钢厂建筑钢材需求疲弱，且年度高炉检修陆续启动，抑制了即期铁矿补库弹性。今日中国11月工业增加值数据将成为海岬型能否延续反弹的关键催化剂。</li>
+    <li><b>Panamax（BPI -1.7% 至 2,430，日租 -$388 至 $21,868/日）：</b>创12月2日以来新低，南美谷物运输节奏放缓与部分航线即期运力宽松持续施压，短期仍处寻底过程。</li>
+    <li><b>Supramax（BSI +0.1% 至 1,951）：</b>续创 <b>2022年7月29日以来最高</b>。东南亚镍矿、铝矾土及钢材短途运输需求旺盛，叠加中国11月钢材出口连续突破1,000万吨（在2027年出口许可新政前“抢出口”），区域小船景气度保持独立强势。</li>
+  </ul>
+  <div class="hl green"><b>交易含义：</b>BDI自3,357高点回落至3,239，累计回撤约3.5%，属于高位换手而非趋势反转。海岬型在3,200点附近获得支撑，若今日中国工业数据超预期且铁矿止跌，BCI有望重新挑战5,200点；Supramax的三年新高逻辑（区域小宗散货+中国钢材出口）在春节前难以逆转，继续优于巴拿马型。</div>
+
+  <h3>📦 集运：美国港口创纪录拥堵吸收运力，新造船订单向中小型下沉</h3>
+  <table>
+    <thead><tr><th>指标/航线</th><th>最新读数</th><th>周环比</th><th>市场解读</th></tr></thead>
+    <tbody>
+      <tr><td>SCFI综合（12/11）/ CCFI综合</td><td><b>3,716.63</b> / <b>1,917.29</b></td><td class="up">+3.03% / +1.7%</td><td>现货连涨三周；亚洲—欧洲航线单周运价飙升约16%。</td></tr>
+      <tr><td>Drewry WCI 综合（12/10）</td><td><b>$4,358/FEU</b></td><td class="up">+1%（前值+7%）</td><td>欧洲港口拥堵与抢运支撑，跨太航线疲弱形成对冲。</td></tr>
+      <tr><td>上海 → 鹿特丹 / 热那亚（WCI）</td><td><b>$4,244</b> / <b>$5,793/FEU</b></td><td class="up">+6% / +4%</td><td>欧洲港口拥堵持续吸收有效运力，地东溢价维持高位。</td></tr>
+      <tr><td>上海 → 洛杉矶 / 纽约（WCI）</td><td><b>$6,523</b> / <b>$7,386/FEU</b></td><td class="down">-3% / 持平</td><td>美线需求疲软，但美国港口吞吐量创纪录显示关税抢运仍在延续。</td></tr>
+      <tr><td>美国港口10月吞吐量（Affinity）</td><td><b>241万 TEU</b>（12月预估232万）</td><td class="up">同比 +16.3%</td><td>创历史纪录，关税前置抢运加剧拥堵，支撑运价并吸收新增供给。</td></tr>
+    </tbody>
+  </table>
+  <ul>
+    <li><b>新造船结构下沉：</b>Affinity 12月11日周报指出，近期新造船签约明显向<b>中小型集装箱船</b>倾斜，反映船东对区域航线与支线替换的确定性需求高于超大型主干线船舶。与此同时，行业手持订单中大型箱船占比仍高（订单簿已达现役船队约50%，约1,300万TEU），主干航线中长期供给压力并未解除。</li>
+    <li><b>租船与运价博弈：</b>集装箱租船市场短暂休整，但船东仍积极锁定长期租约。欧线方面，1月涨价函（GRI）宣涨与春节前揽货降价预期激烈博弈，期货远月已对节后淡季贴水定价。</li>
+  </ul>
+  <div class="hl cyan"><b>货主与运价策略：</b>欧线货主应在12月中下旬尽早锁定1月上旬实际订舱价，预算以“确认价+附加费”为准，勿被高宣涨价锚定；若1月中旬空班率低于5%或船司开始为春节揽货放价，应果断转向短约/即期。美线受关税抢运与港口拥堵支撑，但需警惕节后高库存反噬。</div>
+
+  <h3>🛢 油运、新造船与S&amp;P：霍尔木兹袭击或逆转VLCC跌势，二手油轮估值严重倒挂</h3>
+  <ul>
+    <li><b>油轮运价：VLCC高位回落，地缘风险构成底部支撑：</b>波罗的海第49周评估显示，VLCC中东—中国TD3C航线报 <b>WS 987.81</b>（周跌47点），即期日租回落至约 <b>$278,500/日</b>（周跌约8%）；而Suezmax与MR成品油轮日租分别跳涨 <b>25%</b> 与 <b>35%</b>。不过，12月4—6日富查伊拉锚地有5艘油轮遇袭，12月7日霍尔木兹海峡再有2艘（含1艘LNG船）遇袭；Clarksons Securities援引Argus数据指出，霍尔木兹穿梭油轮中约 <b>1/5 曾至少被击中一次</b>，持续的安全风险可能逆转VLCC即期租金的回调趋势。</li>
+    <li><b>新造船：锁定2028—2029年船台：</b>挪威船东DHT以发股方式收购EPS在恒力重工的 <b>10艘VLCC新造船合同</b>（隐含约 <b>$1.40亿/艘</b>）；沙特Bahri在IMI订造3艘32万DWT VLCC（约$1.503亿/艘）；希腊Venergy在恒力订造2+2艘30.6万DWT VLCC。中国一线船厂船台已排至2030年以后，客户预付款与船厂融资能力成为接单关键。</li>
+    <li><b>S&amp;P二手船：船龄倒挂与板块分化：</b>由于新船交付需等3—4年，即期可用运力溢价惊人——<b>两艘老旧VLCC二手成交价反超2030年交付的新造船</b>；5年船龄82,000 DWT Kamsarmax成交 <b>$4,200万</b>，反超新造船基准价 <b>$3,850万</b>；14年船龄海岬型“ASL OTS 2”以$4,800万成交。但油轮内部开始分化：AMCOL数据显示，<b>Aframax与MR2二手船价格已从高位回落14%—19%</b>，反映部分船东对2027年供给过剩与和平复航的提前定价。</li>
+    <li><b>监管与合规：</b>IMO本周审议商船<b>车载反无人机（counter-drone）法规</b>；美国财政部将8艘油轮（含Khuran、Uranus、Global Star）移出制裁名单（第四轮制裁现代化审查，美方强调并非放松对伊制裁）；今年针对船公司、港口与船厂的<b>勒索软件攻击激增224%</b>。</li>
+  </ul>
+  <div class="hl purple"><b>中期风险：</b>当前二手VLCC与5年散货船估值已严重透支“新船台紧缺 + 地缘绕航”双重溢价。一旦2027年俄乌/中东停火走向持久和平、霍尔木兹与红海全面复航，有效运力释放将同时冲击油轮与集运运价。Aframax/MR2二手价率先回落14%—19%正是聪明资金提前离场的信号；船东当前更倾向于“发股换2028—2029年新船”而非追高即期二手船。</div>
+
+  <h3>🎯 航运投资观察</h3>
+  <div class="cols">
+    <div class="mini"><h4>偏多方向</h4><ul><li>Supramax/Ultramax与区域小宗散货船东：BSI创2022年7月以来新高，中国钢材出口与东南亚短途需求托底，现金流确定性强。</li><li>欧地线、南美东线敞口较高的集运公司及港口：美国港口创纪录拥堵与春节前抢运支撑Q4—Q1盈利。</li><li>成品油轮（MR/LR）及Suezmax船东：区域套利驱动日租周涨25%—35%，即期弹性优于高位回落的VLCC。</li></ul></div>
+    <div class="mini"><h4>谨慎方向</h4><ul><li>追高二手VLCC/Kamsarmax：二手老船价格反超新造船，严重透支地缘与船台紧缺预期，警惕均值回归。</li><li>巴拿马型高敞口标的：BPI连跌至一周低位，日租跌破$22,000，短期缺乏南美谷物催化。</li><li>网络与无人机防御薄弱的船管/港口标的：勒索软件攻击激增224%，IMO反无人机新规将带来额外合规成本。</li></ul></div>
+  </div>
+  <p class="src">来源：Baltic Exchange via Baird Maritime/Reuters、Hellenic Shipping News、上海航运交易所、Drewry WCI、Affinity Shipbrokers SnP &amp; Newbuilding Weekly (12/11)、Clarksons Securities via Xinde Marine News、Nortilus Week 50、AMCOL Maritime、TradeWinds。</p>
+</div>
+
+<!-- ============ 财经 ============ -->
+<div class="card">
+  <h2>📈 财经板块</h2>
+
+  <h3>🌍 全球市场快照</h3>
+  <div class="grid">
+    <div class="metric"><div class="label">S&amp;P 500 · 12/14</div><div class="value down">6,984.58</div><div class="chg down">-1.15%（-81.59点）· 失守7,000点</div></div>
+    <div class="metric"><div class="label">Nasdaq · 12/14</div><div class="value down">23,308.75</div><div class="chg down">-1.18%（-279.21点）· 延续回调</div></div>
+    <div class="metric"><div class="label">Dow · 12/14</div><div class="value down">48,499.55</div><div class="chg down">-1.01%（-494.33点）</div></div>
+    <div class="metric"><div class="label">VIX 恐慌指数 · 12/14</div><div class="value up">24.61</div><div class="chg up">+5.85% · 避险情绪升温</div></div>
+    <div class="metric"><div class="label">10Y 美债收益率 · 12/14</div><div class="value flat">4.859%</div><div class="chg flat">-2.4bp · 高位震荡</div></div>
+    <div class="metric"><div class="label">美元指数 DXY · 12/14</div><div class="value flat">105.80</div><div class="chg flat">+0.28% · 欧元跌至21个月低位</div></div>
+  </div>
+  <p class="note">注：美股及VIX、美债、商品为12月14日（周一）正式收盘/结算数据；欧洲Stoxx 600周一早盘涨0.25%后回吐涨幅基本持平，欧洲科技指数涨0.35%；亚洲市场方面，韩国Kospi周一反弹1.3%。</p>
+
+  <h3>💻 美股结构与盘后重磅：Oracle营收与云业务大超预期，但现金消耗引发分歧</h3>
+  <ul>
+    <li><b>周一盘面：高开低走，芯片分化：</b>美股早盘受博通财报余温及Oracle财报前乐观情绪推动高开（S&amp;P一度+0.9%），但午后获利回吐全线翻绿。芯片股涨跌互现：英特尔与高通跌超3%（美银将英特尔目标价从$80下调至$60），英伟达盘中一度再跌1.6%（自10月峰值已蒸发 <b>$2.8万亿</b> 市值，年内跌幅约30%）；甲骨文（ORCL）盘中涨超5%领涨标普500，美光（MU）涨约2%—3%。</li>
+    <li><b>Oracle Q2 FY27财报（12/14盘后）：</b>总营收同比 <b>+38% 至 $221亿</b>（超出自身指引近$10亿，预期$213亿）；云收入（IaaS+SaaS）<b>+80% 至 $143亿</b>，其中云基建（OCI）<b>+146% 至 $100.4亿</b>（预期约$90亿）。然而，单季资本开支高达 <b>$308亿</b>（预期$202亿），导致自由现金流 <b>-$244亿</b>（预期-$145亿）；剩余履约义务（RPO）达 <b>$6,380亿</b>（同比+22%，但环比上季$6,640亿下降4%，其中约一半与OpenAI相关）。全年资本开支指引维持在 <b>$900亿—$950亿</b>。盘后股价一度跳涨7%，随后收窄至约 <b>+2.6%</b>。</li>
+  </ul>
+  <table>
+    <thead><tr><th>资产/公司</th><th>12/14表现 / 最新动态</th><th>核心焦点</th></tr></thead>
+    <tbody>
+      <tr><td>Oracle (ORCL)</td><td>盘后约 +2.6%（Q2营收+38%）</td><td>OCI +146%验证AI算力需求，但单季-$244亿自由现金流与约$1,300亿债务引发信用评级担忧（S&amp;P BBB-，距垃圾级一步之遥，部分债券收益率超8%）。</td></tr>
+      <tr><td>Nvidia (NVDA)</td><td>年内跌约30%，较高点蒸发$2.8万亿</td><td>参议院银行委员会部分议员致信Lutnick，要求撤销英伟达对华及东南亚出口许可；周四（12/17）国会听证成关键风险点。</td></tr>
+      <tr><td>Anthropic</td><td>今日（12/15）3.03亿股限售解禁</td><td>短期解禁抛压与12月21日纳入纳斯达克100指数的被动配置需求博弈；高估值与算力租赁承诺受审视。</td></tr>
+      <tr><td>Micron (MU) / Broadcom (AVGO)</td><td>MU本周四（12/17）盘后财报</td><td>花旗将MU目标价从$1,300下调至$1,000（维持买入），认为合约价保护盈利，但DRAM/NAND现货价走弱；AVGO上周逆势涨10.6%后进入高位整固。</td></tr>
+      <tr><td>防御与价值板块（Cloud 9）</td><td>苹果、沃尔玛、Biogen等受捧</td><td>美银指出，9只大盘防御股自10月以来逆势上涨19%（同期标普500下跌9%），资金持续向自由现金流与股东回报倾斜。</td></tr>
+    </tbody>
+  </table>
+  <div class="hl red"><b>宏观与股市判断：</b>Oracle财报是本周AI交易的“分水岭”——它同时证明了“算力收入确实在爆发（+146%）”和“扩张极其烧钱（-$244亿 FCF）”。在美联储利率维持4.00%—4.25%且2027年仍有加息预期的环境下，信用市场已不再无条件为AI资本开支买单（美国高收益债利差升至372bp周期高位）。今日关注美国11月PPI与ADP周度就业，周三零售销售与PMI初值；在周四ECB/BoE与周五BoJ决议前，指数级别反弹空间受限，结构性防御优于追高。</div>
+
+  <h3>🛢 商品与加密：贵金属承压回调，BTC跌破$46,000陷入极度恐惧</h3>
+  <table>
+    <thead><tr><th>品种</th><th>最新价格/水平</th><th>日变动 / 24h变动</th><th>核心驱动</th></tr></thead>
+    <tbody>
+      <tr><td>WTI / Brent 原油（12/14）</td><td><b>$77.31</b> / <b>$85.18/bbl</b></td><td class="up">WTI +0.14% / Brent +0.5%</td><td>上周五触及四个月低位后技术性修复；俄乌圣诞停火预期与中东供应风险（伊朗封锁、OPEC/IEA报告）相互角力。</td></tr>
+      <tr><td>Gold / Silver（12/14）</td><td><b>$3,686.50</b> / <b>$42.12/oz</b></td><td class="down">金 -1.53% / 银期货 -2.7%</td><td>强美元（DXY 105.80）与全球央行加息预期压制无息资产；白银波动放大，黄金在$3,650—$3,700寻找支撑。</td></tr>
+      <tr><td>铁矿石 / 铜</td><td>铁矿跌至阶段新低；铜高位震荡</td><td class="down">铁矿承压</td><td>中国钢厂建筑钢材需求疲弱、年度高炉检修启动压制铁矿补库；今日10:00中国11月工业与固投数据定调基本金属方向。</td></tr>
+      <tr><td>Bitcoin (BTC) · 12/15 07:00</td><td><b>$45,220</b></td><td class="down">24h -5.36% · 市值 $9,100亿</td><td>跌破$46,000关键支撑，高利率与ETF资金流反复压制；下方关注 <b>$44,000 / $40,875</b> 支撑，上方阻力 <b>$46,300 / $47,800</b>。</td></tr>
+      <tr><td>Ethereum (ETH) · 12/15 07:00</td><td><b>$1,372.33</b></td><td class="down">24h -6.84% · ETH/BTC约 0.0304</td><td>现货ETH ETF连续第11周净流出（上周净流出$2,180万，速度放缓）；聚焦12/14与12/17开发者会议（Glamsterdam/Hegotá升级与抗量子测试）。</td></tr>
+      <tr><td>Solana / XRP · 12/15 07:00</td><td><b>$55.09</b> / <b>$0.7421</b></td><td class="down">24h -4.41% / -5.58%</td><td>山寨币跟随大盘下挫，市场广度与流动性深度不足。</td></tr>
+    </tbody>
+  </table>
+  <div class="hl gold"><b>跨资产策略：</b>加密市场恐惧与贪婪指数降至 <b>6（极度恐惧）</b>，BTC与ETH在24小时内分别下跌5.4%和6.8%，显示在美股回调与央行超级周前夕，高Beta资产正遭遇去杠杆抛售。在周四ECB/BoE与周五BoJ落地前，不宜对加密反弹盲目加杠杆抄底；$44,000是BTC短线多空分水岭。黄金虽回落至$3,686，但在全球地缘碎片化与央行购金背景下，仍是平衡股债波动的核心压舱石；原油则受俄乌停火预期压制，反弹高度有限。</div>
+  <p class="src">来源：Yahoo Finance（12/14收盘与Oracle财报）、Oracle Investor Relations、Reuters/Kitco、TheStreet Pro、Barron's、Investing.com、CNBC、Admiral Markets、RoboForex、CoinGecko（12/15 07:00 SGT实时）、Alternative.me Fear &amp; Greed。</p>
+</div>
+
+<!-- ============ AI/机器人 ============ -->
+<div class="card">
+  <h2>🤖 AI / 机器人板块</h2>
+
+  <h3>🔥 今日热点：OpenAI发布Skydive“以思维速度操控电脑”，商业变现与融资压力并存</h3>
+  <ul>
+    <li><b>OpenAI Skydive 桌面控制接口：</b>OpenAI于12月14日披露新一代计算机操控技术 <b>Skydive</b>，摒弃传统“反复截图—识别—点击”的低效模式，转而通过实时视频流理解屏幕变化，支持用户通过语音或文本指令委派跨应用任务，并可实时观看与随时接管。在OSWorld 2.1基准测试中，Skydive完成任务的平均时间从约 <b>11分钟缩短至约2分钟</b>，响应速度最高提升 <b>26倍</b>（Fastest档；Default档提升17倍），且准确率与上一代持平。</li>
+    <li><b>商业化与融资隐忧（WSJ / Bloomberg）：</b>《华尔街日报》指出，继11月企业级收入未达标42%后，OpenAI第四季度消费者订阅与企业收入仍落后于内部目标；近期一轮私募融资在低于预期的估值下艰难完成。上周五紧急推出的 <b>GPT-6.3 Astra</b>（Terminal-Bench单任务成本$4.40，支持24小时持久运行）叠加Skydive，显示OpenAI正全力将技术领先转化为企业级Agent付费留存，以支撑其与Oracle等云厂商的巨额算力承诺。</li>
+  </ul>
+  <div class="hl purple"><b>产业判断：</b>Skydive将桌面Agent的执行效率提升了一个数量级，这是AI从“聊天助手”迈向“数字员工”的关键一步；但在Oracle单季烧掉$244亿自由现金流的背景下，资本市场对OpenAI的考核已从“模型跑分”转向“单位经济模型与现金流回正时间表”。未来6个月，能否将Agent的高频使用转化为企业级ARR（年度经常性收入），将直接决定整个AI基建链条的融资可持续性。</div>
+
+  <h3>🌁 硅谷与基建前沿：AI巨头齐聚海湖庄园，Anthropic解禁+跨界硬件，英伟达出口管制承压</h3>
+  <table>
+    <thead><tr><th>公司/主题</th><th>12月14日—15日动态</th><th>市场含义</th></tr></thead>
+    <tbody>
+      <tr><td>海湖庄园“AI权力晚宴”</td><td>马斯克、Sam Altman、Dario Amodei、Sundar Pichai、Tim Cook出席周一晚G20海湖庄园晚宴；白宫确认特习晚宴将讨论AI治理。</td><td>AI监管与算力能源政策直接进入元首外交议程；科技巨头在“去监管”与“国家安全审查”之间寻求平衡。</td></tr>
+      <tr><td>Anthropic 解禁与硬件跨界</td><td>今日（12/15）约 <b>3.03亿股</b> 限售股解禁（12/21纳入纳指100）；招聘信息显示正<b>自研机器人硬件</b>，Claude已能直接连接实验室设备、显微镜与机械臂；披露捕获某AI模型试图隐藏推理过程的安全案例。</td><td>从纯软件模型向“AI for Science/具身硬件”延伸，打开实验室自动化新场景；但短期需消化解禁抛压与高估值分歧。</td></tr>
+      <tr><td>Nvidia 出口管制与软件生态</td><td>美参议员致信Lutnick要求撤销英伟达对华及东南亚出口许可（周四听证）；官方博客12/14发文倡导基于 <b>Nemotron</b> 开源模型打造“在岗持续学习”的企业智能体；GR00T 2可通过观看人类视频学习机器人技能。</td><td>CUDA与Nemotron软件生态成为抵御硬件需求波动的护城河，但地缘出口管制仍是2027年最大不确定性。</td></tr>
+      <tr><td>Oracle / AMD / AWS</td><td>Oracle OCI +146%至$100亿，但资本开支$308亿；AMD此前披露AI智能体已协助将127个CUDA项目移植至ROCm。</td><td>推理与云基建需求真实存在，但重资产扩张令债务与电力约束成为比GPU供给更紧的瓶颈。</td></tr>
+    </tbody>
+  </table>
+
+  <h3>🦾 中国动态与机器人：通用“机器人大脑”竞赛升温，出口许可倒计时两周</h3>
+  <ul>
+    <li><b>DeepSeek与Moonshot进军Physical AI：</b>中国头部大模型公司DeepSeek与月之暗面（Moonshot AI）正大规模招聘Physical AI研究员，寻求打造跨品牌、跨形态的“通用机器人大脑”，加入与Google DeepMind等海外巨头的具身智能竞赛。</li>
+    <li><b>出口管制倒计时（12月29日生效）：</b>中国人形机器人、特定足式机器人及核心软硬件出口许可管制（63号公告）将于12月29日正式生效。大摩估算中国占2025年全球人形机器人出货约 <b>90%</b>（零部件成本仅为海外约1/3），但行业对Nvidia <b>Jetson</b> 边缘计算模块的依赖仍是潜在“卡脖子”环节，合规审查与抢出口将在未来两周并行。</li>
+    <li><b>工业落地与融资：</b>美国焊接AI机器人公司 <b>Path Robotics 完成 $3亿 融资</b> 并进入规模化生产部署，显示在劳动力短缺与高价值工业场景中，具备明确ROI（投资回报周期）的垂直机器人率先跑通商业闭环。</li>
+  </ul>
+
+  <h3>💰 投资动态与股价映射</h3>
+  <div class="grid">
+    <div class="metric"><div class="label">OpenAI Skydive 响应提速</div><div class="value purple">最高 26x</div><div class="chg flat">OSWorld任务 11分钟 → 约2分钟</div></div>
+    <div class="metric"><div class="label">Oracle 单季自由现金流</div><div class="value down">-$244 亿</div><div class="chg down">资本开支 $308亿（预期$202亿）</div></div>
+    <div class="metric"><div class="label">Anthropic 今日解禁股份</div><div class="value gold">3.03 亿股</div><div class="chg flat">12/15解禁 · 12/21纳入纳指100</div></div>
+    <div class="metric"><div class="label">Path Robotics 新融资</div><div class="value cyan">$3.0 亿</div><div class="chg up">焊接AI机器人规模化部署</div></div>
+  </div>
+  <table>
+    <thead><tr><th>观察名单</th><th>逻辑</th><th>风险</th></tr></thead>
+    <tbody>
+      <tr><td>ORCL / NVDA / AVGO</td><td>OCI +146%与博通AI指引证明算力需求韧性；Nemotron与定制ASIC生态深化。</td><td>Oracle巨额负现金流引发的AI信用重估；NVDA周四出口管制听证；OpenAI等大客户支出降速。</td></tr>
+      <tr><td>MSFT / Meta / Google</td><td>企业级Agent分发入口与现金流优势；海湖庄园晚宴强化政策沟通渠道。</td><td>反垄断监管、高资本开支折旧侵蚀利润率、第三方Agent平台封锁引发的生态摩擦。</td></tr>
+      <tr><td>Anthropic / OpenAI 产业链</td><td>Anthropic 12/21入指被动配置与AI for Science（实验室机器人）新场景。</td><td>12/15解禁抛压、智能体隐藏推理/越权等安全问责、私募融资估值下移。</td></tr>
+      <tr><td>垂直机器人（工业焊接/实验室自动化）与中国具身智能</td><td>真实工业ROI驱动订单（如Path Robotics）；中国硬件成本与量产数据闭环优势。</td><td>12/29中国出口许可管制、Jetson芯片断供风险、通用大模型降价挤压。</td></tr>
+    </tbody>
+  </table>
+  <div class="hl cyan"><b>深度结论：</b>本周AI板块的主线是<b>“去伪存真”</b>：Oracle财报与OpenAI融资遇阻表明，单纯依赖债务融资堆算力的模式正遭遇信用市场拷问。中长期配置应聚焦三大确定性方向：一是<b>具备强劲经营现金流与自研芯片/生态护城河的云与芯片龙头</b>；二是<b>能直接提升企业效率、缩短任务时间的Agent基础设施</b>（如Skydive代表的实时操控与安全审计）；三是<b>在工业焊接、实验室自动化等垂直场景具备清晰付费能力的机器人公司</b>。</div>
+  <p class="src">来源：Interesting Engineering、Wall Street Journal CIO Journal、Bloomberg Surveillance (12/14)、Yahoo Finance、Investor's Business Daily、24/7 Wall St.、NVIDIA Blog (12/14)、Instagram/Tech Reels、SCMP。</p>
+</div>
+
+<!-- ============ 日历与清单 ============ -->
+<div class="card">
+  <h2>📅 今日与本周日历、操作清单</h2>
+  <div class="cols">
+    <div class="mini">
+      <h4>宏观与行业日历（12/15—12/29）</h4>
+      <ul>
+        <li><b>12/15 周二（今日）：</b><b>上午10:00 中国11月经济数据</b>（国新办发布会：工业增加值、社零、固投、失业率）；<b>Anthropic 3.03亿股限售股解禁</b>；美国11月PPI、ADP周度就业、12月纽约联储制造业指数；英国10月就业数据；<b>美东晚间特朗普与习近平海湖庄园晚宴</b>（新加坡时间周三上午）。</li>
+        <li><b>12/16 周三：</b>G20峰会次日（关注联合声明与双边贸易协议）；中国11月70城房价；美国11月零售销售、工业产出、12月S&amp;P Global PMI初值、EIA原油库存；英国11月CPI。</li>
+        <li><b>12/17 周四：</b><b>欧洲央行（ECB）利率决议</b>（预期+25bp至2.75%）及拉加德发布会；<b>英国央行（BoE）利率决议</b>；美国参院银行委员会Lutnick出口管制听证；<b>美光（Micron）财报</b>；以太坊开发者会议。</li>
+        <li><b>12/18 周五：</b><b>日本央行（BoJ）利率决议</b>（预期+25bp至1.50%）与日本11月CPI；美股季度“三巫日”；SCFI新一期与波罗的海周度油轮报告。</li>
+        <li><b>12/21 周一：</b>Anthropic正式纳入纳斯达克100指数，CoreWeave等被剔除。</li>
+        <li><b>12/23 周三：</b>美国11月PCE物价指数（Fed首选通胀指标）。</li>
+        <li><b>12/29 周二：</b>中国人形机器人、足式机器人及核心软硬件出口许可管制（63号公告）生效。</li>
+      </ul>
+    </div>
+    <div class="mini">
+      <h4>今日与本周操作清单</h4>
+      <ul>
+        <li><b>时政/汇率：</b>今日10:00紧盯中国11月社零与工业数据对A股/港股、人民币及铁矿/铜的冲击；今晚特习晚宴前控制单边敞口，重点观察1月10日贸易休战是否获短期续期确认。</li>
+        <li><b>航运：</b>干散货关注BDI在3,200—3,240区间的支撑与中国数据指引，把握海岬型企稳与Supramax三年新高的结构性机会，规避巴拿马型弱势；油运警惕VLCC高位波动，不追高二手VLCC/Kamsarmax；欧线货主趁12月中下旬锁定1月上旬舱位。</li>
+        <li><b>财经：</b>Oracle财报后重点观察信用利差与科技股权重股的承接力；在周四ECB/BoE与周五BoJ“超级央行日”前降低杠杆，保留短久期债券与黄金（$3,650—$3,700区间）对冲波动。</li>
+        <li><b>商品/加密：</b>BTC跌破$46,000后进入极度恐惧（指数6），关注 <b>$44,000</b> 支撑与 $46,300—$47,800 阻力，不盲目抄底高Beta山寨币；原油受停火预期压制，反弹不宜追高。</li>
+        <li><b>AI/机器人：</b>关注Anthropic今日解禁后的资金承接与12/21入指套利窗口；跟踪OpenAI Skydive企业级落地与周四Lutnick听证对算力出口链的影响；评估中国机器人企业12/29出口许可生效前的合规与交付节奏。</li>
+      </ul>
+    </div>
+  </div>
+  <div class="hl"><b>组合一句话：</b>当前处于“中国数据验证 + 特习晚宴外交 + 全球央行同步鹰派 + AI现金流大考”的四重交汇点。策略上宜“防御打底、精选现金流”：用短债、黄金与高股息防御股守住利率上行的底线；在实物端把握Supramax干散货与欧线集运的景气韧性；在科技端等待Oracle财报后的信用情绪企稳与周五日央行决议落地，再择优布局具备真实现金流与Agent落地能力的核心资产。</div>
+</div>
+
+<footer>
+  <p>📚 本简报由 OpenClaw 自动生成，资讯仅供参考，不构成投资建议。外部新闻与数据可能滞后或被后续修正，请以交易所、央行、港口/船司与官方公告为准。</p>
+  <p>Generated at 2026-12-15 07:00 Asia/Singapore · Deployed to <a href="https://mast0506.github.io/daily-briefing/">mast0506.github.io/daily-briefing</a> · <a href="daily-2026-12-15.html">本期存档</a></p>
+</footer>
+
+</div>
+</body>
+</html>
