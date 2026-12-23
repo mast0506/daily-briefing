@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日深度简报 · 2026年12月22日</title>
+<meta name="description" content="2026年12月22日每日深度简报：航运、财经、时政、AI与机器人全维度分析。">
+<style>
+  :root{
+    --bg:#0d1117;--card:#161b22;--card2:#1c2330;--border:#2d333b;
+    --text:#e6edf3;--muted:#8b949e;--accent:#58a6ff;
+    --up:#3fb950;--down:#f85149;--gold:#d29922;--purple:#bc8cff;--cyan:#39c5cf;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.72;padding:20px}
+  .wrap{max-width:1120px;margin:0 auto}
+  header{text-align:center;padding:38px 22px;border:1px solid var(--border);border-radius:18px;background:linear-gradient(135deg,#161b22 0%,#182236 55%,#121826 100%);margin-bottom:24px}
+  header h1{font-size:30px;letter-spacing:2px}
+  header .date{color:var(--muted);margin-top:10px;font-size:14px}
+  header .tags{margin-top:15px}
+  header .tag{display:inline-block;padding:4px 12px;margin:3px;border-radius:20px;font-size:12px;border:1px solid var(--border);color:var(--muted);background:rgba(255,255,255,.02)}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px;margin-bottom:24px;box-shadow:0 10px 30px rgba(0,0,0,.16)}
+  .card h2{font-size:21px;margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid var(--border)}
+  .card h3{font-size:16px;margin:22px 0 10px;color:var(--accent)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:14px 0}
+  .metric{background:var(--card2);border:1px solid var(--border);border-radius:12px;padding:14px;text-align:center;min-height:104px}
+  .metric .label{font-size:12px;color:var(--muted)}
+  .metric .value{font-size:21px;font-weight:800;margin:5px 0}
+  .metric .chg{font-size:13px}
+  .up{color:var(--up)}.down{color:var(--down)}.flat{color:var(--muted)}.gold{color:var(--gold)}.purple{color:var(--purple)}.cyan{color:var(--cyan)}
+  table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0}
+  th,td{padding:10px;text-align:left;border-bottom:1px solid var(--border);vertical-align:top}
+  th{color:var(--muted);font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.4px}
+  tr:hover td{background:rgba(88,166,255,.04)}
+  ul{padding-left:21px}
+  li{margin:9px 0}
+  .hl{background:var(--card2);border-left:3px solid var(--accent);padding:15px 17px;border-radius:0 12px 12px 0;margin:15px 0;font-size:14px}
+  .hl.gold{border-left-color:var(--gold)}.hl.red{border-left-color:var(--down)}.hl.green{border-left-color:var(--up)}.hl.purple{border-left-color:var(--purple)}.hl.cyan{border-left-color:var(--cyan)}
+  .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+  .mini{background:var(--card2);border:1px solid var(--border);border-radius:12px;padding:16px}
+  .mini h4{font-size:14px;margin-bottom:8px;color:var(--text)}
+  .src{color:var(--muted);font-size:12px;margin-top:12px}
+  .note{font-size:12px;color:var(--muted);margin-top:10px}
+  footer{text-align:center;color:var(--muted);font-size:12px;padding:26px 10px 10px}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .divider{height:1px;background:var(--border);margin:22px 0}
+  .pill{display:inline-block;border:1px solid var(--border);border-radius:999px;padding:2px 9px;font-size:12px;color:var(--muted);margin:2px 4px 2px 0;background:rgba(255,255,255,.02)}
+  .tab-bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px;justify-content:center}
+  .tab-btn{padding:10px 22px;border-radius:12px;border:1px solid var(--border);background:var(--card);color:var(--muted);font-size:14px;cursor:pointer;transition:all .2s;font-family:inherit}
+  .tab-btn:hover{border-color:var(--accent);color:var(--text)}
+  .tab-btn.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .tab-content{display:none}
+  .tab-content.active{display:block}
+  @media(max-width:640px){body{padding:12px}.card{padding:20px}header h1{font-size:24px}.metric .value{font-size:18px}th,td{font-size:12px;padding:8px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>📊 每日深度简报</h1>
+  <div class="date">2026年12月22日 星期二 · 新加坡时间 07:30 · 数据截至 12月21日全球收盘、12月22日早间资讯</div>
+  <div class="tags">
+    <span class="tag">🚢 航运</span><span class="tag">📈 财经</span>
+    <span class="tag">📰 时政</span><span class="tag">🤖 AI/机器人</span>
+    <span class="tag">🔗 GitHub Pages: daily-briefing</span>
+  </div>
+</header>
+
+<!-- Tab Navigation -->
+<div class="tab-bar">
+  <button class="tab-btn active" onclick="showTab('overview')">🧭 总览</button>
+  <button class="tab-btn" onclick="showTab('shipping')">🚢 航运</button>
+  <button class="tab-btn" onclick="showTab('finance')">📈 财经</button>
+  <button class="tab-btn" onclick="showTab('politics')">📰 时政</button>
+  <button class="tab-btn" onclick="showTab('ai')">🤖 AI/机器人</button>
+</div>
+
+<!-- ============ 总览 ============ -->
+<div id="overview" class="tab-content active">
+<div class="card">
+  <h2>🧭 今日总览</h2>
+  <div class="cols">
+    <div class="mini">
+      <h4>🚢 航运：BDI六连阴后企稳3173，油轮遭袭推升Brent至$88.85</h4>
+      <ul>
+        <li>BDI最新报<b>3,173</b>（12/17），自12/11高点回落约3%，连跌6日但幅度温和。BCI 5,012、BPI 2,308、BSI 1,930。Capesize日均租金$41,953。</li>
+        <li>油轮市场剧震：12/17至少<b>8艘油轮在中东遭袭</b>，Brent周涨6%至<b>$88.85</b>，12/20伊拉克水域再遭无人机袭击。霍尔木兹海峡两船被击中。</li>
+        <li>S&P市场活跃：AXIA第51周（12/14-18）记录<b>14船14笔交易</b>，披露总额约$328M。16年Suezmax <i>Nordic Vega</i>以超$100M成交。</li>
+      </ul>
+    </div>
+    <div class="mini">
+      <h4>📈 财经：全球股指普涨，NVDA反弹+5.23%，中东推升油价</h4>
+      <ul>
+        <li>美股周五（12/19）收盘：道指<b>49,799.83</b>（+0.45%）、标普<b>7,349.16</b>（+0.66%）、纳指<b>25,017.28</b>（+0.52%）。<b>NVDA $144.97（+5.23%）</b>、TSLA $402.47（+2.32%）。</li>
+        <li>A股（12/19）：上证<b>3,624.26</b>（+0.12%）、深成指<b>10,833.03</b>（+1.03%）、创业板指<b>2,365.32</b>（+1.15%）。港股恒指<b>22,214.80</b>（+0.95%）、恒生科技<b>3,642.78</b>（+2.53%）。</li>
+        <li>欧洲（12/19）：DAX <b>25,784.98</b>（+1.26%）、CAC40 <b>8,221.56</b>（+0.82%）、FTSE100 <b>10,753.45</b>（+0.64%）。美元指数106.14（-0.28%）。</li>
+        <li>商品：Brent <b>$88.85</b>（周涨6%）、WTI $80.46、伦铜<b>$12,001.50/吨</b>。LPR维持1Y 3.00%/5Y 3.50%。</li>
+      </ul>
+    </div>
+  </div>
+  <div class="cols" style="margin-top:16px">
+    <div class="mini">
+      <h4>📰 时政：美对欧下"普京安全协议"最后通牒，中东局势持续升温</h4>
+      <ul>
+        <li><b>美国向欧洲发出最后通牒</b>（Politico 12/21）：Kushner要求欧洲与俄罗斯就欧洲新安全秩序达成协议，否则美国不考虑对乌安全保证。欧洲多国反弹。</li>
+        <li><b>中东</b>（12/21）：胡塞武装袭击沙特吉赞港，霍尔木兹海峡两船被击中；伊朗宣布重新激活核计划关键设施；伊拉克水域油轮遭无人机袭击（12/20）。</li>
+        <li><b>中国</b>（12/21）：王毅出席中国—中亚外长第七次会晤（泉州），推动"中国+中亚五国"合作机制深化。</li>
+      </ul>
+    </div>
+    <div class="mini">
+      <h4>🤖 AI：OpenAI发布Voyager全模态模型，全球AI融资持续高热</h4>
+      <ul>
+        <li><b>OpenAI Voyager</b>（12/22发布）：全新AI辅助平台，集成多模态理解、推理与自动化工作流，面向企业级场景。</li>
+        <li><b>GPT-Ada芯片设计</b>：OpenAI自研AI芯片架构曝光，专为大规模推理优化。</li>
+        <li>全球AI融资：澳大利亚2026年AI/软件赛道融资<b>A$4.63B</b>（61轮），Deep Tech & Robotics <b>A$1.40B</b>（30轮）。</li>
+        <li>机器人公司Embo获<b>$110M</b>融资，开发世界模型（World Model）驱动的具身智能系统。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ============ 航运板块 ============ -->
+<div id="shipping" class="tab-content">
+<div class="card">
+  <h2>🚢 航运板块 · 完整版</h2>
+
+  <h3>📊 波罗的海指数（最新收盘：2026年12月17日，18日后为圣诞节前淡季）</h3>
+  <div class="grid">
+    <div class="metric"><div class="label">BDI 波罗的海干散货指数</div><div class="value">3,173</div><div class="chg down">▼ 连跌6日 · 自12/11高点回落~3%</div></div>
+    <div class="metric"><div class="label">BCI 好望角型指数</div><div class="value">5,012</div><div class="chg flat">— 高位震荡</div></div>
+    <div class="metric"><div class="label">BPI 巴拿马型指数</div><div class="value">2,308</div><div class="chg flat">— 稳中偏弱</div></div>
+    <div class="metric"><div class="label">BSI 超灵便型指数</div><div class="value">1,930</div><div class="chg flat">— 小幅回落</div></div>
+    <div class="metric"><div class="label">BDTI 成品油轮指数</div><div class="value gold">~5,040</div><div class="chg up">▲ 油轮受地缘政治推升（12/1数据）</div></div>
+  </div>
+  <div class="note">数据来源：Baltic Exchange / Plotio Global / FX678。BDI趋势：10/31 2,714 → 11/19 2,901 → 11/26 3,152 → 12/17 3,173。整体仍处于年度高位区间，12月回调属正常季节性调整。</div>
+
+  <h3>💰 各船型日租金（2026年12月17日）</h3>
+  <table>
+    <tr><th>船型</th><th>日租金（美元/天）</th><th>变动</th><th>备注</th></tr>
+    <tr><td><b>Capesize 好望角型</b></td><td>$41,953</td><td class="down">-$187</td><td>铁矿石运输需求支撑，仍处高位</td></tr>
+    <tr><td><b>Panamax 巴拿马型</b></td><td>~$18,500–19,200</td><td class="flat">持平</td><td>BPI 2,308点对应水平；粮食/煤炭贸易支撑</td></tr>
+    <tr><td><b>Supramax 超灵便型</b></td><td>~$21,000</td><td class="flat">微降</td><td>BSI 1,930点；区域贸易活跃</td></tr>
+    <tr><td><b>VLCC 超大型油轮</b></td><td>显著上行</td><td class="up">▲</td><td>中东局势推升战争险溢价；BDTI 5,040（12/1）</td></tr>
+    <tr><td><b>Suezmax 苏伊士型</b></td><td>显著上行</td><td class="up">▲</td><td>Nordic Vega 16年船龄卖出$100M+，反映运价预期强烈</td></tr>
+  </table>
+  <div class="note">注：油轮日租金因12/17中东油轮遇袭事件大幅波动，具体数字各经纪行差异较大。建议参考Clarksons/Baltic Exchange最新评估。</div>
+
+  <h3>🏗️ 新造船订单与市场动态</h3>
+  <div class="hl gold">
+    <b>新造船价格持续倒挂：</b>Q4 2026数据显示，<b>15年船龄VLCC二手价达$160.4M</b>，反超新造船价$131.5M；<b>15年Suezmax二手价$93.2M</b> vs 新造船$90.5M。二手船比新船还贵，反映即期运价飙升带来的现金流溢价。（来源：ShipsTrading.com，2026-12-04）
+  </div>
+  <div class="hl">
+    <b>脱硫塔（Scrubber）溢价显著：</b>同周两艘2010年中国造Supramax对比——带脱硫塔<i>GANNET BULKER</i>成交$16.2M vs 不带脱硫塔<i>CHLOE</i> $12.0M，溢价<b>$4.2M（+35%）</b>。（来源：ShipsTrading.com，2026-12-01）
+  </div>
+  <ul>
+    <li><b>DHT 10艘VLCC转售</b>：DHT从恒力重工（Hengli）接收10艘VLCC转售订单，未披露价格。此前报道恒力重工正在大规模扩张造船产能。（来源：AXIA Week 51）</li>
+    <li>希腊船东持续青睐日本造年轻船型；中国买家则聚焦17年左右的老船高性价比吨位。</li>
+  </ul>
+
+  <h3>🔄 二手船交易（S&amp;P）详情</h3>
+  <h4>AXIA Week 51（12月14–18日）：14船 / 14笔交易 / 披露总额 ~$328M</h4>
+  <table>
+    <tr><th>船名</th><th>船型</th><th>载重吨</th><th>建造年</th><th>船厂</th><th>价格</th><th>买方</th><th>备注</th></tr>
+    <tr><td><b>NORDIC VEGA</b></td><td>Suezmax</td><td>163,940</td><td>2010</td><td>渤海造船(中国)</td><td class="up"><b>&gt;$100M</b></td><td>未披露</td><td>Nordic American Tankers出售，16年船龄创纪录价格</td></tr>
+    <tr><td><b>ANDROS SPIRIT</b></td><td>Kamsarmax</td><td>—</td><td>2012</td><td>韩国</td><td>$19.25M</td><td>未披露</td><td>与上周姊妹船DENSA PELICAN $19.2M价格一致</td></tr>
+    <tr><td><b>ANGELIC ANNA</b></td><td>Handysize (open-hatch)</td><td>—</td><td>2012</td><td>Saiki(日本)</td><td>$18M</td><td>未披露</td><td>上周已挂牌招标</td></tr>
+    <tr><td><b>SHANDONG FU DE</b></td><td>—</td><td>—</td><td>2018</td><td>—</td><td>—</td><td>—</td><td>本周唯一10年以下船龄交易</td></tr>
+    <tr><td colspan="8">另有多笔Supramax成交（$13M–$21M区间），其中8/14艘船龄超15年，5艘11–15年。（来源：AXIA Shipping Intelligence Week 51）</td></tr>
+  </table>
+
+  <h4>Xclusiv Week 50（12月14日发布）散货船交易</h4>
+  <table>
+    <tr><th>船名</th><th>载重吨</th><th>建造年</th><th>船厂</th><th>价格</th><th>买方/备注</th></tr>
+    <tr><td>SAMC TRANSPORTER</td><td>206,306</td><td>2006</td><td>Imabari(日本)</td><td>$33M</td><td>带脱硫塔；Newcastlemax</td></tr>
+    <tr><td>GREEN POWER</td><td>94,998</td><td>2004</td><td>Oshima(日本)</td><td>$11.3M</td><td>中国买家；煤炭运输船</td></tr>
+    <tr><td>KEY JOURNEY</td><td>80,591</td><td>2012</td><td>Universal(日本)</td><td>$23M</td><td>Newport客户；Kamsarmax</td></tr>
+    <tr><td>XINDE HONOR</td><td>75,756</td><td>2006</td><td>Sanoyas(日本)</td><td>$13M+</td><td>Panamax</td></tr>
+    <tr><td>NAVIGR8 VENUS</td><td>55,639</td><td>2012</td><td>Hyundai Vinashin(越南)</td><td>$17M-</td><td>Supramax</td></tr>
+    <tr><td>FEI RUN</td><td>56,928</td><td>2011</td><td>Jiangsu Eastern(中国)</td><td>$14.7M</td><td>拍卖成交</td></tr>
+    <tr><td>VIET THUAN 56-05</td><td>56,024</td><td>2004</td><td>Mitsui Tamano(日本)</td><td>$11.4M</td><td>中国买家</td></tr>
+  </table>
+
+  <h4>Xclusiv Week 50 油轮交易</h4>
+  <table>
+    <tr><th>船名</th><th>载重吨</th><th>建造年</th><th>船厂</th><th>价格</th><th>备注</th></tr>
+    <tr><td>TIAN SHU XING / WUZHOU</td><td>49,994</td><td>2025</td><td>连云港</td><td>$45.6M</td><td>附3.5年期租约 $24.5K/天，Precious Shipping客户</td></tr>
+    <tr><td>NURA KARA</td><td>38,396</td><td>2008</td><td>GSI(中国)</td><td>$19M-</td><td>希腊买家</td></tr>
+    <tr><td>KORSARO</td><td>25,997</td><td>2008</td><td>Cicek Tersane(土耳其)</td><td>~$14M</td><td>冰级1A，环氧涂层</td></tr>
+    <tr><td>LAVRAKI / CITY ISLAND</td><td>20,811 / 19,996</td><td>2007</td><td>Usuki / Fukuoka(日本)</td><td>$32M (en bloc)</td><td>打包出售，STST</td></tr>
+    <tr><td>SEA FORTUNE</td><td>19,766</td><td>2005</td><td>Fukuoka(日本)</td><td>$12M</td><td>德国买家</td></tr>
+    <tr><td>ASL ORCHID</td><td>12,571</td><td>2011</td><td>Kitanihon(日本)</td><td>$16.8M</td><td>IMO II/III</td></tr>
+  </table>
+
+  <h3>📰 航运行业新闻</h3>
+  <div class="hl red">
+    <b>⚠️ 中东油轮安全危机（12/17–21，连续5日发酵）：</b><br>
+    • 12/17：至少<b>8艘油轮在中东地区遇袭</b>（Reuters 12/18报道），其中6艘装载原油。<br>
+    • 12/20：伊拉克安全媒体中心确认，一艘油轮在伊拉克水域遭<b>无人机袭击</b>，无人员伤亡。<br>
+    • 12/21：胡塞武装袭击沙特<b>吉赞港</b>；霍尔木兹海峡<b>两船被击中</b>。<br>
+    • 影响：Brent原油周涨<b>6%</b>至$88.85；油轮战争险保费飙升；BDTI指数大幅走高。<br>
+    <span class="src">来源：Reuters / Associated Press / Gulf News，2026-12-18至21</span>
+  </div>
+  <div class="hl">
+    <b>拆解市场：</b>本周干散货拆船价$460–505/LDT（印度/孟加拉），油轮拆船价$480–525/LDT。ARES1集装箱船（1989年韩国造）以$565/LDT售往孟加拉；MALAYSIA STAR滚装船（1992年日本造）$630/LDT。（来源：Xclusiv Week 50，2026-12-14）
+  </div>
+  <div class="hl cyan">
+    <b>老旧船溢价持续：</b>二手油轮市场2026年持续火热，10年船龄VLCC二手价已升至<b>$100M+</b>，而2月中旬该数字仅$80M中段。Hafnia确认出售10艘老旧油轮（4艘LR1、2艘MR、4艘Handysize）至外部买家，进行船队更新。（来源：ShipUniverse，2026-02-26；AXIA Week 51更新）
+  </div>
+  <div class="hl green">
+    <b>S&P市场特征：</b>AXIA第51周信号总结——14艘成交船中，<b>8艘超15年船龄</b>，仅1艘10年以下。Supramax为最活跃船型（5艘，$13M–$21M）。老旧船主导的S&P市场说明：在高运价环境下，买家更愿意以低价买入老船获取现金流，而非等待新造船交付。（来源：AXIA Week 51）
+  </div>
+</div>
+</div>
+
+<!-- ============ 财经板块 ============ -->
+<div id="finance" class="tab-content">
+<div class="card">
+  <h2>📈 财经板块 · 完整版</h2>
+
+  <h3>🌍 全球市场概览（2026年12月19-21日收盘）</h3>
+  <div class="grid">
+    <div class="metric"><div class="label">道琼斯工业指数</div><div class="value">49,799.83</div><div class="chg up">▲ +0.45%</div></div>
+    <div class="metric"><div class="label">标普500</div><div class="value">7,349.16</div><div class="chg up">▲ +0.66%</div></div>
+    <div class="metric"><div class="label">纳斯达克综合</div><div class="value">25,017.28</div><div class="chg up">▲ +0.52%</div></div>
+    <div class="metric"><div class="label">美元指数 DXY</div><div class="value">106.14</div><div class="chg down">▼ -0.28%</div></div>
+    <div class="metric"><div class="label">Brent原油</div><div class="value gold">$88.85</div><div class="chg up">▲ 周涨6%</div></div>
+    <div class="metric"><div class="label">WTI原油</div><div class="value gold">$80.46</div><div class="chg up">▲ 中东局势推升</div></div>
+  </div>
+
+  <h3>📊 股票市场详细数据</h3>
+  <table>
+    <tr><th>指数/个股</th><th>收盘</th><th>涨跌</th><th>市场</th></tr>
+    <tr><td>道琼斯工业</td><td>49,799.83</td><td class="up">+0.45%</td><td>美股（12/19收盘）</td></tr>
+    <tr><td>标普500</td><td>7,349.16</td><td class="up">+0.66%</td><td>美股（12/19收盘）</td></tr>
+    <tr><td>纳斯达克综合</td><td>25,017.28</td><td class="up">+0.52%</td><td>美股（12/19收盘）</td></tr>
+    <tr><td><b>NVIDIA (NVDA)</b></td><td>$144.97</td><td class="up"><b>+5.23%</b></td><td>美股（12/21 09:30 ET实时）</td></tr>
+    <tr><td><b>Tesla (TSLA)</b></td><td>$402.47</td><td class="up"><b>+2.32%</b></td><td>美股（12/21 09:30 ET实时）</td></tr>
+    <tr><td>上证指数</td><td>3,624.26</td><td class="up">+0.12%</td><td>A股（12/19收盘）</td></tr>
+    <tr><td>深证成指</td><td>10,833.03</td><td class="up">+1.03%</td><td>A股（12/19收盘）</td></tr>
+    <tr><td>创业板指</td><td>2,365.32</td><td class="up">+1.15%</td><td>A股（12/19收盘）</td></tr>
+    <tr><td>恒生指数</td><td>22,214.80</td><td class="up">+0.95%</td><td>港股（12/19收盘）</td></tr>
+    <tr><td>恒生科技指数</td><td>3,642.78</td><td class="up">+2.53%</td><td>港股（12/19收盘）</td></tr>
+    <tr><td>DAX 30</td><td>25,784.98</td><td class="up">+1.26%</td><td>德国（12/19收盘）</td></tr>
+    <tr><td>CAC 40</td><td>8,221.56</td><td class="up">+0.82%</td><td>法国（12/19收盘）</td></tr>
+    <tr><td>FTSE 100</td><td>10,753.45</td><td class="up">+0.64%</td><td>英国（12/19收盘）</td></tr>
+    <tr><td>Sensex</td><td>83,277.82</td><td class="down">-0.45%</td><td>印度（12/21收盘，油价+PSU银行拖累）</td></tr>
+    <tr><td>Nifty 50</td><td>25,562.55</td><td class="down">-0.65%</td><td>印度（12/21收盘）</td></tr>
+  </table>
+
+  <h3>🛢️ 大宗商品</h3>
+  <table>
+    <tr><th>品种</th><th>价格</th><th>变动</th><th>备注</th></tr>
+    <tr><td>Brent原油（2027年3月合约）</td><td>$88.85/桶</td><td class="up">周涨6.0%</td><td>12/17油轮遇袭推升；12/21盘中-0.3%</td></tr>
+    <tr><td>WTI原油（2027年2月合约）</td><td>$80.46/桶</td><td class="up">上行</td><td>中东供应担忧</td></tr>
+    <tr><td>伦铜（LME）</td><td>$12,001.50/吨</td><td class="flat">—</td><td>近期数据</td></tr>
+    <tr><td>MCX黄金（2027年2月期货）</td><td>₹125,294/10g</td><td class="down">-0.34%</td><td>印度商品交易所 12/21</td></tr>
+    <tr><td>MCX白银（2027年3月期货）</td><td>₹150,386/kg</td><td class="down">-0.68%</td><td>印度商品交易所 12/21</td></tr>
+  </table>
+
+  <h3>₿ 加密货币</h3>
+  <div class="hl gold">
+    <b>BTC</b> 近期在 <b>$88,000–90,000</b> 区间震荡（12月中旬曾触及$88,693）。近期波动受中东局势和美元流动性双重影响。ETH 持续承压，12月中旬约 <b>$1,379</b> 区域，创年内新低。（数据来源：Coinbase Prediction Markets / 市场综合）
+  </div>
+
+  <h3>🏦 央行政策与宏观数据</h3>
+  <ul>
+    <li><b>中国LPR（12月）</b>：1年期 <b>3.00%</b>，5年期以上 <b>3.50%</b>，维持不变。逆周期调节政策持续。</li>
+    <li><b>美元指数</b> 106.14（-0.28%），美元走软为新兴市场资产提供喘息空间。</li>
+    <li><b>印度市场</b>（12/21）：Sensex跌370点至83,277，Nifty跌160点至25,562。PSU银行、原油上涨、中东紧张三因素压制。外资12月初净流入₹22,000 crore。Pernod Ricard印度子公司已秘密提交IPO文件。</li>
+    <li><b>国际油价</b>：12/17至少8艘油轮中东遇袭（Reuters），IEA将2027年全球石油过剩预期削减超1/3，因伊朗战争和乌克兰冲突导致供应受限。</li>
+  </ul>
+
+  <h3>💡 投资机会分析</h3>
+  <div class="cols">
+    <div class="mini">
+      <h4>🛢️ 机会一：油轮股 & 能源运输</h4>
+      <p>中东局势持续升级（胡塞袭击沙特港口、霍尔木兹海峡封锁风险、伊拉克水域无人机袭击），油轮运价和战争险保费同步飙升。BDTI指数走高+二手油轮价格创历史新高（15年VLCC $160M+），利好：Frontline (FRO)、Euronav、Teekay Tankers (TNK)。</p>
+      <span class="src">风险提示：若伊朗核谈判突破，地缘溢价可能快速消退</span>
+    </div>
+    <div class="mini">
+      <h4>🤖 机会二：AI基础设施 & 芯片</h4>
+      <p>NVDA 12/21反弹+5.23%至$144.97，但距历史高点仍大幅回撤。OpenAI自研芯片（GPT-Ada）曝光，短期内利好代工/封装链。半导体设备ETF规模突破2,000亿元（中国），全球AI资本开支持续扩张。</p>
+      <span class="src">关注：NVDA、AMD、台积电、ASML</span>
+    </div>
+    <div class="mini">
+      <h4>🏭 机会三：黄金 & 避险资产</h4>
+      <p>中东冲突+美国财政赤字+央行购金三重驱动，金价维持高位。MCX黄金虽短期回调-0.34%，但全球央行持续增持。建议配置5–10%黄金ETF或实物黄金作为组合对冲。</p>
+      <span class="src">关注：GLD、GDX、实物金条</span>
+    </div>
+    <div class="mini">
+      <h4>🚢 机会四：干散货航运股</h4>
+      <p>BDI虽连跌6日但仍处3,100+高位（同比翻倍以上），Capesize日租金$42K远高于盈亏平衡线。中国"稳增长"政策+铁矿石补库周期支撑Q1运价。关注：Star Bulk (SBLK)、Golden Ocean (GOGL）、招商轮船。</p>
+      <span class="src">风险：中国地产拖累+巴西雨季影响铁矿石发运</span>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ============ 时政板块 ============ -->
+<div id="politics" class="tab-content">
+<div class="card">
+  <h2>📰 时政板块 · 完整版</h2>
+
+  <h3>🇨🇳 中国要闻</h3>
+  <div class="hl">
+    <b>王毅出席中国—中亚外长第七次会晤</b>（12/21，福建泉州）<br>
+    中国外交部长王毅与中亚五国外长（哈萨克斯坦、吉尔吉斯斯坦、塔吉克斯坦、土库曼斯坦、乌兹别克斯坦）举行第七次会晤。各方就"中国+中亚五国"合作机制、一带一路项目推进、地区安全与互联互通深入交换意见。王毅强调中方将持续深化同中亚国家全方位合作，共同维护地区和平稳定。<br>
+    <span class="src">来源：人民网 world.people.com.cn，2026-12-22</span>
+  </div>
+  <div class="hl">
+    <b>第18届中国经济年会在北京举行</b>（12/20）<br>
+    主题为"锚定'十五五'：新机遇·新动力"。中央财经委员会办公室分管日常工作的副主任韩文秀作主旨演讲，国家发改委、工信部等多位部委官员解读中央经济工作会议精神。会议聚焦2027年经济工作部署、扩内需、科技创新与新质生产力。<br>
+    <span class="src">来源：新华社 / 中国经济年会组委会，2026-12-20</span>
+  </div>
+
+  <h3>🇺🇸 美国要闻</h3>
+  <div class="hl red">
+    <b>⚠️ 美国对欧洲发出"普京安全协议"最后通牒</b>（12/21，POLITICO独家）<br>
+    特朗普总统的顶级和平特使<b>贾里德·库什纳（Jared Kushner）</b>向欧洲各国发出明确信号：欧洲必须与俄罗斯就"欧洲新安全秩序"达成协议，否则美国将<b>不考虑向乌克兰提供安全保证</b>。库什纳将此作为美国继续参与欧洲安全架构的前提条件。欧洲多国官员强烈反弹，认为此举等于让欧洲在普京的条件下接受安全保障，可能鼓励俄罗斯的进一步侵略行为。<br>
+    <span class="src">来源：POLITICO Europe，2026-12-21</span>
+  </div>
+  <div class="hl">
+    <b>G20迈阿密峰会后续</b>（12/14–15峰会的持续影响）<br>
+    G20峰会期间，特习晚宴释放芯片合作缓和信号；美方宣布对越南20%、印度17%的"对等关税"。全球供应链重构仍在持续，美方以关税工具重塑贸易格局的策略未变。<br>
+    <span class="src">来源：综合Reuters / Bloomberg，2026-12-14至21</span>
+  </div>
+
+  <h3>🇪🇺 欧洲要闻</h3>
+  <div class="hl purple">
+    <b>欧洲面临美俄"安全架构重组"压力</b>（12/21）<br>
+    POLITICO报道，美国要求欧洲在俄罗斯威胁下自行承担更多安全责任。欧洲领导人担心特朗普政府可能绕开北约框架，直接与普京达成涉及乌克兰领土和安全安排的交易。德国、法国、波兰等国正紧急磋商应对立场。欧盟内部对"是否以领土让步换取停火"分歧严重。<br>
+    <span class="src">来源：POLITICO Europe，2026-12-21</span>
+  </div>
+
+  <h3>🌍 全球其他（中东 / 亚太 / 非洲 / 拉美）</h3>
+  <div class="hl red">
+    <b>🔥 中东局势持续升级（12/17–21）</b><br>
+    • <b>油轮遇袭</b>：12/17至少8艘油轮在中东遭袭（6艘载原油）；12/20伊拉克水域一艘油轮遭无人机袭击；12/21霍尔木兹海峡两船被击中。<br>
+    • <b>胡塞武装</b>：袭击沙特吉赞港（Jizan），红海-阿拉伯海航运安全形势恶化。<br>
+    • <b>伊朗</b>：宣布重新激活核计划关键设施，核谈判前景堪忧。此前一周Brent/WTI曾跌超7%（因伊朗缓和预期），目前完全逆转。<br>
+    • <b>加沙</b>：停火谈判仍在推进，但胡塞武装的行动给地区降温努力蒙上阴影。<br>
+    <span class="src">来源：Reuters / AP / Gulf News，2026-12-17至21</span>
+  </div>
+  <div class="hl cyan">
+    <b>印度市场受中东局势拖累</b>（12/21）<br>
+    Sensex跌370点至83,277（-0.45%），Nifty跌160点至25,562（-0.65%）。原油上涨+PSU银行走弱+中东紧张三因素共振。分析师认为短期油价和中东进展仍将是印度市场核心变量。<br>
+    <span class="src">来源：Kotak Neo Closing Bell，2026-12-21</span>
+  </div>
+
+  <h3>🔬 深度分析</h3>
+  <div class="hl gold">
+    <b>美欧关系重构的深层逻辑：</b>库什纳的"最后通牒"并非孤立事件，而是特朗普政府"美国优先2.0"战略的延续。其核心逻辑是：美国不愿再为欧洲安全无限买单，要求欧洲在北约框架外与俄罗斯"直接交易"。这可能加速欧洲战略自主进程（欧洲防务一体化、独立军费提升），但也可能导致跨大西洋联盟的历史性裂缝。对乌克兰而言，如果美国撤出安全承诺，欧洲是否有能力和意愿填补空白，将决定冲突的最终走向。<br>
+    <span class="src">分析基于：POLITICO Europe报道 + 综合智库观点</span>
+  </div>
+  <div class="hl">
+    <b>中东"油轮战争"的战略影响：</b>12/17以来连续5日的油轮遇袭事件（8艘以上），加上胡塞对沙特港口的攻击，标志着中东冲突已从"代理人战争"升级为"航运咽喉战"。霍尔木兹海峡（全球20%石油运输通道）和曼德海峡（红海入口）同时面临威胁。这将导致：1) 全球石油运输成本系统性上升；2) 保险公司提高战争险费率；3) 各国加速战略石油储备；4) 可能推动新能源转型加速。<br>
+    <span class="src">分析基于：Reuters / IEA报告 / Gulf News综合</span>
+  </div>
+</div>
+</div>
+
+<!-- ============ AI/机器人板块 ============ -->
+<div id="ai" class="tab-content">
+<div class="card">
+  <h2>🤖 AI/机器人板块 · 完整版</h2>
+
+  <h3>🚀 硅谷前沿</h3>
+  <div class="hl">
+    <b>OpenAI发布Voyager平台</b>（12/22，Yahoo Tech首发）<br>
+    OpenAI正式推出<b>Voyager</b>——一款面向企业级的AI辅助平台，集成多模态理解、推理与自动化工作流。Voyager被视为OpenAI在"AI Agent"方向的重要落子，旨在帮助企业将AI从"对话工具"升级为"自主执行者"。平台支持文档理解、代码生成、数据分析和跨应用自动化操作。业内分析认为这是对Microsoft Copilot和Google Gemini for Workspace的直接竞争。<br>
+    <span class="src">来源：Yahoo Tech，2026-12-22</span>
+  </div>
+  <div class="hl purple">
+    <b>OpenAI自研芯片"GPT-Ada"曝光</b><br>
+    OpenAI的专用AI芯片设计细节流出，代号"GPT-Ada"。该芯片针对大规模推理（inference）场景优化，采用先进制程和定制化架构，目标是降低对NVIDIA GPU的依赖。此举与Microsoft、Google、Amazon的自研芯片战略一致，预示着AI算力"去NVIDIA化"趋势加速。<br>
+    <span class="src">来源：Yahoo Tech / 行业分析，2026-12</span>
+  </div>
+  <div class="hl cyan">
+    <b>澳大利亚AI/机器人融资全景（2026年度数据，12/12更新）</b><br>
+    2026年澳大利亚AI和软件赛道共融资 <b>A$4.63B</b>（61轮），占全澳创业公司融资总额53.8%。Deep Tech & Robotics融资 <b>A$1.40B</b>（30轮）。全澳2026年融资总额A$8.61B（190轮），中位数轮次A$7.13M。最大单笔为Firmus Pre-IPO轮 <b>A$2.85B</b>（2026年8月）。悉尼+墨尔本占全澳融资68%。<br>
+    <span class="src">来源：ScaleSuite Australian Startup Funding 2026，2026-12-12</span>
+  </div>
+
+  <h3>🇨🇳 中国动态</h3>
+  <div class="hl gold">
+    <b>中国具身智能机器人"掌门天团"格局成型</b>（12/18，凤凰网深度报道）<br>
+    2026年人形机器人与具身智能成为中国硬科技最受关注方向，资本市场、产业资本与地方政府密集入场。核心创始人图谱：<br>
+    • <b>王兴兴</b>：宇树科技创始人/董事长兼CEO，1990年生于浙江余姚，上海大学机械工程硕士。宇树已成为全球四足机器人出货量最大的公司。<br>
+    • <b>邓泰华+彭志辉（稚晖君）</b>：智元机器人"产业老将+技术IP"双核心。2022年邀约彭志辉，2023年2月创立智元；2025年7月宣布以约21亿元收购上纬新材，打通资本市场通道。<br>
+    • 另有<b>傅利叶智能、星动纪元、银河通用、逐际动力、众擎机器人、松延动力、加速进化、自变量机器人、灵初智能</b>等新锐企业。<br>
+    <span class="src">来源：凤凰网财经 / 董事会网具身智能研究院，2026-12-18</span>
+  </div>
+
+  <h3>🌏 新加坡/东南亚视角</h3>
+  <div class="hl">
+    <b>新加坡：AI治理与芯片中转枢纽地位强化</b><br>
+    新加坡继续深化作为亚太地区AI治理和半导体中转枢纽的角色。G20峰会后，新加坡在AI伦理框架和跨境数据流动规则制定中的影响力提升。本地AI初创企业在企业级Agent和金融科技AI方向持续获得融资。<br>
+    <span class="src">来源：综合行业观察</span>
+  </div>
+
+  <h3>🔬 技术突破</h3>
+  <div class="cols">
+    <div class="mini">
+      <h4>大模型</h4>
+      <p>OpenAI Voyager将多模态推理与自动化执行融合，代表从"对话式AI"到"行动式AI"的关键跃迁。GPT-Ada芯片则为大模型推理提供定制化算力路径。</p>
+    </div>
+    <div class="mini">
+      <h4>人形机器人</h4>
+      <p>中国具身智能赛道2026年爆发，宇树/智元/优必选等公司加速产品迭代。宇树四足机器人已规模化出货，人形机器人进入小批量量产阶段。</p>
+    </div>
+    <div class="mini">
+      <h4>世界模型（World Model）</h4>
+      <p>机器人公司Embo获<b>$110M融资</b>，专注开发世界模型驱动的具身智能系统。世界模型被视为实现通用机器人智能的关键技术路径——让机器人像人类一样"理解"物理世界因果规律。</p>
+    </div>
+    <div class="mini">
+      <h4>AI芯片</h4>
+      <p>GPT-Ada + Microsoft Maia + Google TPU v6 + Amazon Trainium，四大AI实验室全部走向自研芯片。NVIDIA面临"蛋糕被分食"的中期挑战，但短期仍保持CUDA生态护城河。</p>
+    </div>
+  </div>
+
+  <h3>💰 投资动态</h3>
+  <table>
+    <tr><th>公司</th><th>赛道</th><th>金额</th><th>说明</th><th>来源</th></tr>
+    <tr><td><b>Embo</b></td><td>机器人/世界模型</td><td>$110M</td><td>开发世界模型驱动的具身智能系统</td><td>Deezer/5 Minute AI News</td></tr>
+    <tr><td><b>Firmus</b></td><td>AI基础设施（澳大利亚）</td><td>A$2.85B (Pre-IPO)</td><td>2026年8月，澳大利亚最大单笔融资</td><td>ScaleSuite</td></tr>
+    <tr><td><b>Airwallex</b></td><td>金融科技</td><td>A$460M (Series H)</td><td>2026年6月</td><td>ScaleSuite</td></tr>
+    <tr><td><b>Metacognition</b></td><td>AI机器人</td><td>$5M (Pre-seed追加)</td><td>总额达$15M</td><td>ScaleSuite / Airtree</td></tr>
+    <tr><td><b>MP Space</b></td><td>航天电源系统</td><td>$23M (Seed)</td><td>Blackbird领投</td><td>ScaleSuite</td></tr>
+  </table>
+
+  <h3>📈 相关公司股价</h3>
+  <div class="grid">
+    <div class="metric"><div class="label">NVIDIA (NVDA)</div><div class="value">$144.97</div><div class="chg up">▲ +5.23%</div></div>
+    <div class="metric"><div class="label">Tesla (TSLA)</div><div class="value">$402.47</div><div class="chg up">▲ +2.32%</div></div>
+    <div class="metric"><div class="label">恒生科技指数</div><div class="value">3,642.78</div><div class="chg up">▲ +2.53%（12/19）</div></div>
+    <div class="metric"><div class="label">A股创业板</div><div class="value">2,365.32</div><div class="chg up">▲ +1.15%（12/19）</div></div>
+  </div>
+  <div class="note">NVDA 12/21盘中反弹+5.23%至$144.97，此前因市场担忧AI资本开支见顶和自研芯片替代效应而大幅回调。TSLA受自动驾驶进展和人形机器人Optimus量产预期支撑。</div>
+
+  <h3>🔍 投资分析</h3>
+  <div class="hl gold">
+    <b>AI Agent元年已至：</b>OpenAI Voyager的发布标志着AI行业正式进入"Agent时代"。2026年是从"AI能聊天"到"AI能干活"的转折年。企业级Agent市场预计将在2027年爆发，相关投资机会包括：1) Agent编排与中间件；2) 垂直行业Agent（法律/医疗/金融）；3) AI安全与对齐。短期内，拥有最多企业数据入口的公司（Microsoft、Salesforce、ServiceNow）最具优势。<br>
+    <span class="src">分析基于：OpenAI Voyager发布 / 行业趋势综合判断</span>
+  </div>
+  <div class="hl">
+    <b>自研芯片"去NVIDIA化"的双刃剑效应：</b>OpenAI GPT-Ada芯片的曝光既是NVIDIA的利空（客户变竞争者），也是利好（验证AI算力需求持续增长）。中期看，NVIDIA在训练芯片的主导地位难以撼动，但推理芯片市场份额可能被自研方案蚕食。投资者应关注：1) NVIDIA推理收入占比变化；2) 自研芯片量产时间表；3) AMD/Intel在推理市场的差异化竞争策略。<br>
+    <span class="src">风险提示：芯片从设计到量产通常需18-24个月，短期影响有限</span>
+  </div>
+</div>
+</div>
+
+<footer>
+  <p>📊 每日深度简报 · 2026年12月22日 · 数据截至12月21日全球收盘 / 12月22日早间资讯</p>
+  <p>来源：Baltic Exchange / AXIA / Xclusiv / Reuters / Politico / Yahoo Finance / Kotak Neo / 人民网 / 凤凰网 / Yahoo Tech / ScaleSuite / ShipsTrading.com</p>
+  <p style="margin-top:8px">⚠️ 本简报仅供信息参考，不构成投资建议。投资有风险，决策需谨慎。</p>
+  <p style="margin-top:8px"><a href="https://mast0506.github.io/daily-briefing/">🌐 历史简报存档</a></p>
+</footer>
+
+</div>
+
+<script>
+function showTab(id) {
+  document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  event.target.classList.add('active');
+}
+</script>
+
+</body>
+</html>
